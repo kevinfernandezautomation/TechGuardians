@@ -1,0 +1,2442 @@
+{
+  "ctfl": {
+    "easy": [
+      {
+        "id": "ISTQB-CTFL-EASY-01",
+        "certification": "ctfl",
+        "topic": "Objetivo de pruebas",
+        "difficulty": "easy",
+        "q": "¿Cuál es un objetivo de las pruebas de software?",
+        "a": [
+          "Proporcionar información para evaluar la calidad y los riesgos",
+          "Garantizar que ningún fallo aparecerá en producción",
+          "Demostrar que el producto no tiene defectos"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Proporcionar información para evaluar la calidad y los riesgos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-EASY-02",
+        "certification": "ctfl",
+        "topic": "Pruebas estáticas",
+        "difficulty": "easy",
+        "q": "¿Qué caracteriza a las pruebas estáticas?",
+        "a": [
+          "Requieren ejecutar todos los casos automatizados",
+          "Permiten examinar productos de trabajo sin ejecutar el software",
+          "Se realizan únicamente después de desplegar el producto"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: Permiten examinar productos de trabajo sin ejecutar el software.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-EASY-03",
+        "certification": "ctfl",
+        "topic": "Valor límite",
+        "difficulty": "easy",
+        "q": "¿Qué datos son relevantes en un análisis de valores límite?",
+        "a": [
+          "Los valores situados en los límites y sus proximidades",
+          "Solo valores seleccionados al azar",
+          "Únicamente el valor promedio de la entrada"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Los valores situados en los límites y sus proximidades.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-EASY-04",
+        "certification": "ctfl",
+        "topic": "Partición de equivalencia",
+        "difficulty": "easy",
+        "q": "¿En qué consiste la partición de equivalencia?",
+        "a": [
+          "Probar todas las combinaciones de datos posibles",
+          "Seleccionar siempre el primer y último registro",
+          "Agrupar datos que deberían recibir un tratamiento similar"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Agrupar datos que deberían recibir un tratamiento similar.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-EASY-05",
+        "certification": "ctfl",
+        "topic": "Transición de estados",
+        "difficulty": "easy",
+        "q": "¿Cuándo resulta apropiada la prueba de transición de estados?",
+        "a": [
+          "Cuando el comportamiento depende del estado previo y del evento",
+          "Cuando solo interesa el color de la interfaz",
+          "Cuando no existen reglas de negocio"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Cuando el comportamiento depende del estado previo y del evento.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-EASY-06",
+        "certification": "ctfl",
+        "topic": "Tabla de decisión",
+        "difficulty": "easy",
+        "q": "¿Qué permite representar una tabla de decisión?",
+        "a": [
+          "La duración exacta de cada tarea del proyecto",
+          "Combinaciones de condiciones y acciones esperadas",
+          "La estructura física de una base de datos"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: Combinaciones de condiciones y acciones esperadas.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-EASY-07",
+        "certification": "ctfl",
+        "topic": "Regresión",
+        "difficulty": "easy",
+        "q": "¿Cuál es el propósito de las pruebas de regresión?",
+        "a": [
+          "Verificar exclusivamente los requisitos nuevos",
+          "Reemplazar la revisión del código fuente",
+          "Detectar efectos no deseados de cambios sobre funcionalidades existentes"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Detectar efectos no deseados de cambios sobre funcionalidades existentes.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-EASY-08",
+        "certification": "ctfl",
+        "topic": "Priorización",
+        "difficulty": "easy",
+        "q": "¿Qué criterio es adecuado para priorizar pruebas?",
+        "a": [
+          "La combinación de riesgo, impacto y probabilidad de fallo",
+          "El orden alfabético de las pantallas",
+          "La preferencia estética del equipo"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: La combinación de riesgo, impacto y probabilidad de fallo.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-EASY-09",
+        "certification": "ctfl",
+        "topic": "Defectos",
+        "difficulty": "easy",
+        "q": "¿Qué debe incluir un reporte de defecto reproducible?",
+        "a": [
+          "Pasos, datos, resultado esperado y resultado observado",
+          "Únicamente el nombre del desarrollador",
+          "Solo una captura de pantalla sin contexto"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Pasos, datos, resultado esperado y resultado observado.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-EASY-10",
+        "certification": "ctfl",
+        "topic": "Criterios de salida",
+        "difficulty": "easy",
+        "q": "¿Qué expresan los criterios de salida de pruebas?",
+        "a": [
+          "La cantidad de personas que desarrollan el producto",
+          "La obligación de alcanzar cero defectos en cualquier sistema",
+          "Condiciones acordadas para determinar si las pruebas pueden concluir"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Condiciones acordadas para determinar si las pruebas pueden concluir.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      }
+    ],
+    "normal": [
+      {
+        "id": "ISTQB-CTFL-NORMAL-01",
+        "certification": "ctfl",
+        "topic": "Objetivo de pruebas",
+        "difficulty": "normal",
+        "q": "Un equipo debe comunicar los riesgos restantes antes de liberar una aplicación. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Proporcionar información para evaluar la calidad y los riesgos",
+          "Demostrar que el producto no tiene defectos",
+          "Garantizar que ningún fallo aparecerá en producción"
+        ],
+        "correct": 0,
+        "why": "En este contexto, proporcionar información para evaluar la calidad y los riesgos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-NORMAL-02",
+        "certification": "ctfl",
+        "topic": "Pruebas estáticas",
+        "difficulty": "normal",
+        "q": "Se revisa una historia de usuario antes de programar su funcionalidad. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Se realizan únicamente después de desplegar el producto",
+          "Requieren ejecutar todos los casos automatizados",
+          "Permiten examinar productos de trabajo sin ejecutar el software"
+        ],
+        "correct": 2,
+        "why": "En este contexto, permiten examinar productos de trabajo sin ejecutar el software.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-NORMAL-03",
+        "certification": "ctfl",
+        "topic": "Valor límite",
+        "difficulty": "normal",
+        "q": "Un campo acepta edades enteras desde 18 hasta 65 años. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Los valores situados en los límites y sus proximidades",
+          "Solo valores seleccionados al azar",
+          "Únicamente el valor promedio de la entrada"
+        ],
+        "correct": 0,
+        "why": "En este contexto, los valores situados en los límites y sus proximidades.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-NORMAL-04",
+        "certification": "ctfl",
+        "topic": "Partición de equivalencia",
+        "difficulty": "normal",
+        "q": "Un formulario admite importes entre 1 y 1000. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Seleccionar siempre el primer y último registro",
+          "Agrupar datos que deberían recibir un tratamiento similar",
+          "Probar todas las combinaciones de datos posibles"
+        ],
+        "correct": 1,
+        "why": "En este contexto, agrupar datos que deberían recibir un tratamiento similar.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-NORMAL-05",
+        "certification": "ctfl",
+        "topic": "Transición de estados",
+        "difficulty": "normal",
+        "q": "Una cuenta se bloquea después de varios intentos fallidos. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Cuando solo interesa el color de la interfaz",
+          "Cuando el comportamiento depende del estado previo y del evento",
+          "Cuando no existen reglas de negocio"
+        ],
+        "correct": 1,
+        "why": "En este contexto, cuando el comportamiento depende del estado previo y del evento.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-NORMAL-06",
+        "certification": "ctfl",
+        "topic": "Tabla de decisión",
+        "difficulty": "normal",
+        "q": "Una promoción depende del tipo de cliente y del importe comprado. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "La duración exacta de cada tarea del proyecto",
+          "La estructura física de una base de datos",
+          "Combinaciones de condiciones y acciones esperadas"
+        ],
+        "correct": 2,
+        "why": "En este contexto, combinaciones de condiciones y acciones esperadas.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-NORMAL-07",
+        "certification": "ctfl",
+        "topic": "Regresión",
+        "difficulty": "normal",
+        "q": "Una corrección del cálculo de impuestos podría alterar el total de una factura. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Detectar efectos no deseados de cambios sobre funcionalidades existentes",
+          "Verificar exclusivamente los requisitos nuevos",
+          "Reemplazar la revisión del código fuente"
+        ],
+        "correct": 0,
+        "why": "En este contexto, detectar efectos no deseados de cambios sobre funcionalidades existentes.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-NORMAL-08",
+        "certification": "ctfl",
+        "topic": "Priorización",
+        "difficulty": "normal",
+        "q": "Hay poco tiempo para probar un proceso de pago y una pantalla informativa. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "La preferencia estética del equipo",
+          "La combinación de riesgo, impacto y probabilidad de fallo",
+          "El orden alfabético de las pantallas"
+        ],
+        "correct": 1,
+        "why": "En este contexto, la combinación de riesgo, impacto y probabilidad de fallo.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-NORMAL-09",
+        "certification": "ctfl",
+        "topic": "Defectos",
+        "difficulty": "normal",
+        "q": "Una transferencia bancaria muestra un saldo incorrecto. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Solo una captura de pantalla sin contexto",
+          "Pasos, datos, resultado esperado y resultado observado",
+          "Únicamente el nombre del desarrollador"
+        ],
+        "correct": 1,
+        "why": "En este contexto, pasos, datos, resultado esperado y resultado observado.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-NORMAL-10",
+        "certification": "ctfl",
+        "topic": "Criterios de salida",
+        "difficulty": "normal",
+        "q": "El equipo debe decidir si se cumplen las condiciones de cierre de pruebas. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "La cantidad de personas que desarrollan el producto",
+          "La obligación de alcanzar cero defectos en cualquier sistema",
+          "Condiciones acordadas para determinar si las pruebas pueden concluir"
+        ],
+        "correct": 2,
+        "why": "En este contexto, condiciones acordadas para determinar si las pruebas pueden concluir.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      }
+    ],
+    "hard": [
+      {
+        "id": "ISTQB-CTFL-HARD-01",
+        "certification": "ctfl",
+        "topic": "Objetivo de pruebas",
+        "difficulty": "hard",
+        "q": "Un equipo debe comunicar los riesgos restantes antes de liberar una aplicación. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Proporcionar información para evaluar la calidad y los riesgos",
+          "Garantizar que ningún fallo aparecerá en producción",
+          "Demostrar que el producto no tiene defectos"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: Proporcionar información para evaluar la calidad y los riesgos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-HARD-02",
+        "certification": "ctfl",
+        "topic": "Pruebas estáticas",
+        "difficulty": "hard",
+        "q": "Se revisa una historia de usuario antes de programar su funcionalidad. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Se realizan únicamente después de desplegar el producto",
+          "Requieren ejecutar todos los casos automatizados",
+          "Permiten examinar productos de trabajo sin ejecutar el software"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: Permiten examinar productos de trabajo sin ejecutar el software.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-HARD-03",
+        "certification": "ctfl",
+        "topic": "Valor límite",
+        "difficulty": "hard",
+        "q": "Un campo acepta edades enteras desde 18 hasta 65 años. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Los valores situados en los límites y sus proximidades",
+          "Solo valores seleccionados al azar",
+          "Únicamente el valor promedio de la entrada"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: Los valores situados en los límites y sus proximidades.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-HARD-04",
+        "certification": "ctfl",
+        "topic": "Partición de equivalencia",
+        "difficulty": "hard",
+        "q": "Un formulario admite importes entre 1 y 1000. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Probar todas las combinaciones de datos posibles",
+          "Seleccionar siempre el primer y último registro",
+          "Agrupar datos que deberían recibir un tratamiento similar"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: Agrupar datos que deberían recibir un tratamiento similar.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-HARD-05",
+        "certification": "ctfl",
+        "topic": "Transición de estados",
+        "difficulty": "hard",
+        "q": "Una cuenta se bloquea después de varios intentos fallidos. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Cuando el comportamiento depende del estado previo y del evento",
+          "Cuando no existen reglas de negocio",
+          "Cuando solo interesa el color de la interfaz"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: Cuando el comportamiento depende del estado previo y del evento.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-HARD-06",
+        "certification": "ctfl",
+        "topic": "Tabla de decisión",
+        "difficulty": "hard",
+        "q": "Una promoción depende del tipo de cliente y del importe comprado. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "La estructura física de una base de datos",
+          "La duración exacta de cada tarea del proyecto",
+          "Combinaciones de condiciones y acciones esperadas"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: Combinaciones de condiciones y acciones esperadas.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-HARD-07",
+        "certification": "ctfl",
+        "topic": "Regresión",
+        "difficulty": "hard",
+        "q": "Una corrección del cálculo de impuestos podría alterar el total de una factura. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Reemplazar la revisión del código fuente",
+          "Verificar exclusivamente los requisitos nuevos",
+          "Detectar efectos no deseados de cambios sobre funcionalidades existentes"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: Detectar efectos no deseados de cambios sobre funcionalidades existentes.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-HARD-08",
+        "certification": "ctfl",
+        "topic": "Priorización",
+        "difficulty": "hard",
+        "q": "Hay poco tiempo para probar un proceso de pago y una pantalla informativa. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "La preferencia estética del equipo",
+          "La combinación de riesgo, impacto y probabilidad de fallo",
+          "El orden alfabético de las pantallas"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: La combinación de riesgo, impacto y probabilidad de fallo.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-HARD-09",
+        "certification": "ctfl",
+        "topic": "Defectos",
+        "difficulty": "hard",
+        "q": "Una transferencia bancaria muestra un saldo incorrecto. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Únicamente el nombre del desarrollador",
+          "Pasos, datos, resultado esperado y resultado observado",
+          "Solo una captura de pantalla sin contexto"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Pasos, datos, resultado esperado y resultado observado.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      },
+      {
+        "id": "ISTQB-CTFL-HARD-10",
+        "certification": "ctfl",
+        "topic": "Criterios de salida",
+        "difficulty": "hard",
+        "q": "El equipo debe decidir si se cumplen las condiciones de cierre de pruebas. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "La obligación de alcanzar cero defectos en cualquier sistema",
+          "Condiciones acordadas para determinar si las pruebas pueden concluir",
+          "La cantidad de personas que desarrollan el producto"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Condiciones acordadas para determinar si las pruebas pueden concluir.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "4.0.1"
+      }
+    ]
+  },
+  "ctpt": {
+    "easy": [
+      {
+        "id": "ISTQB-CTPT-EASY-01",
+        "certification": "ctpt",
+        "topic": "Tiempo de respuesta",
+        "difficulty": "easy",
+        "q": "¿Qué mide el tiempo de respuesta de una solicitud?",
+        "a": [
+          "El número total de usuarios registrados",
+          "El intervalo entre enviar la solicitud y recibir la respuesta",
+          "El espacio ocupado por los archivos de registro"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: El intervalo entre enviar la solicitud y recibir la respuesta.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-EASY-02",
+        "certification": "ctpt",
+        "topic": "Rendimiento de procesamiento",
+        "difficulty": "easy",
+        "q": "¿Qué representa el throughput de un servicio?",
+        "a": [
+          "La temperatura del procesador",
+          "El número de defectos encontrados en pruebas funcionales",
+          "La cantidad de trabajo completado por unidad de tiempo"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: La cantidad de trabajo completado por unidad de tiempo.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-EASY-03",
+        "certification": "ctpt",
+        "topic": "Prueba de carga",
+        "difficulty": "easy",
+        "q": "¿Qué se evalúa principalmente en una prueba de carga?",
+        "a": [
+          "La apariencia visual de la interfaz",
+          "Solo el funcionamiento sin usuarios",
+          "El comportamiento bajo una carga esperada o representativa"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: El comportamiento bajo una carga esperada o representativa.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-EASY-04",
+        "certification": "ctpt",
+        "topic": "Prueba de estrés",
+        "difficulty": "easy",
+        "q": "¿Qué busca una prueba de estrés?",
+        "a": [
+          "Medir solo el tiempo de compilación",
+          "Observar el comportamiento al superar los límites previstos",
+          "Comprobar únicamente los colores del diseño"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: Observar el comportamiento al superar los límites previstos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-EASY-05",
+        "certification": "ctpt",
+        "topic": "Prueba de resistencia",
+        "difficulty": "easy",
+        "q": "¿Qué permite detectar una prueba de resistencia prolongada?",
+        "a": [
+          "Degradación o consumo acumulativo de recursos con el tiempo",
+          "Errores ortográficos en las etiquetas",
+          "Incompatibilidad exclusiva con un navegador"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Degradación o consumo acumulativo de recursos con el tiempo.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-EASY-06",
+        "certification": "ctpt",
+        "topic": "Percentil",
+        "difficulty": "easy",
+        "q": "¿Qué significa un tiempo de respuesta p95 de 900 ms?",
+        "a": [
+          "El promedio de todas las observaciones es exactamente 900 ms",
+          "El 95 % de las observaciones no supera aproximadamente 900 ms",
+          "El 95 % de las solicitudes falla"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: El 95 % de las observaciones no supera aproximadamente 900 ms.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-EASY-07",
+        "certification": "ctpt",
+        "topic": "Cuello de botella",
+        "difficulty": "easy",
+        "q": "¿Qué es un cuello de botella de rendimiento?",
+        "a": [
+          "Un defecto exclusivamente visual",
+          "Un recurso o componente que limita la capacidad del sistema",
+          "Una pantalla sin texto alternativo"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: Un recurso o componente que limita la capacidad del sistema.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-EASY-08",
+        "certification": "ctpt",
+        "topic": "Modelo de carga",
+        "difficulty": "easy",
+        "q": "¿Qué debe reflejar un modelo de carga realista?",
+        "a": [
+          "Una única transacción repetida sin justificación",
+          "Solo el número total de pantallas",
+          "Patrones de uso, mezcla de transacciones y concurrencia esperada"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Patrones de uso, mezcla de transacciones y concurrencia esperada.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-EASY-09",
+        "certification": "ctpt",
+        "topic": "Métricas",
+        "difficulty": "easy",
+        "q": "¿Qué conjunto de métricas ayuda a analizar el rendimiento?",
+        "a": [
+          "Solo el tamaño de la tipografía",
+          "Únicamente el número de ramas de Git",
+          "Latencia, tasa de errores, throughput y uso de recursos"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Latencia, tasa de errores, throughput y uso de recursos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-EASY-10",
+        "certification": "ctpt",
+        "topic": "Criterio de aceptación",
+        "difficulty": "easy",
+        "q": "¿Cómo debe expresarse un objetivo verificable de rendimiento?",
+        "a": [
+          "Solo como una opinión de un usuario",
+          "Con una métrica, umbral y condiciones de carga definidos",
+          "Como una afirmación genérica de que el sistema debe ser rápido"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: Con una métrica, umbral y condiciones de carga definidos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      }
+    ],
+    "normal": [
+      {
+        "id": "ISTQB-CTPT-NORMAL-01",
+        "certification": "ctpt",
+        "topic": "Tiempo de respuesta",
+        "difficulty": "normal",
+        "q": "Un servicio debe responder en menos de dos segundos. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "El espacio ocupado por los archivos de registro",
+          "El intervalo entre enviar la solicitud y recibir la respuesta",
+          "El número total de usuarios registrados"
+        ],
+        "correct": 1,
+        "why": "En este contexto, el intervalo entre enviar la solicitud y recibir la respuesta.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-NORMAL-02",
+        "certification": "ctpt",
+        "topic": "Rendimiento de procesamiento",
+        "difficulty": "normal",
+        "q": "Un sistema procesa 800 transacciones por minuto. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "La cantidad de trabajo completado por unidad de tiempo",
+          "La temperatura del procesador",
+          "El número de defectos encontrados en pruebas funcionales"
+        ],
+        "correct": 0,
+        "why": "En este contexto, la cantidad de trabajo completado por unidad de tiempo.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-NORMAL-03",
+        "certification": "ctpt",
+        "topic": "Prueba de carga",
+        "difficulty": "normal",
+        "q": "Una tienda espera 2000 compradores simultáneos durante una promoción. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "La apariencia visual de la interfaz",
+          "El comportamiento bajo una carga esperada o representativa",
+          "Solo el funcionamiento sin usuarios"
+        ],
+        "correct": 1,
+        "why": "En este contexto, el comportamiento bajo una carga esperada o representativa.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-NORMAL-04",
+        "certification": "ctpt",
+        "topic": "Prueba de estrés",
+        "difficulty": "normal",
+        "q": "La cantidad de solicitudes aumenta más allá de la capacidad planificada. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Medir solo el tiempo de compilación",
+          "Comprobar únicamente los colores del diseño",
+          "Observar el comportamiento al superar los límites previstos"
+        ],
+        "correct": 2,
+        "why": "En este contexto, observar el comportamiento al superar los límites previstos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-NORMAL-05",
+        "certification": "ctpt",
+        "topic": "Prueba de resistencia",
+        "difficulty": "normal",
+        "q": "Un servicio permanece bajo carga sostenida durante ocho horas. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Degradación o consumo acumulativo de recursos con el tiempo",
+          "Errores ortográficos en las etiquetas",
+          "Incompatibilidad exclusiva con un navegador"
+        ],
+        "correct": 0,
+        "why": "En este contexto, degradación o consumo acumulativo de recursos con el tiempo.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-NORMAL-06",
+        "certification": "ctpt",
+        "topic": "Percentil",
+        "difficulty": "normal",
+        "q": "Se comparan percentiles de latencia de dos versiones de una API. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "El 95 % de las observaciones no supera aproximadamente 900 ms",
+          "El promedio de todas las observaciones es exactamente 900 ms",
+          "El 95 % de las solicitudes falla"
+        ],
+        "correct": 0,
+        "why": "En este contexto, el 95 % de las observaciones no supera aproximadamente 900 ms.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-NORMAL-07",
+        "certification": "ctpt",
+        "topic": "Cuello de botella",
+        "difficulty": "normal",
+        "q": "La CPU alcanza saturación mientras crece la cola de solicitudes. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Un recurso o componente que limita la capacidad del sistema",
+          "Una pantalla sin texto alternativo",
+          "Un defecto exclusivamente visual"
+        ],
+        "correct": 0,
+        "why": "En este contexto, un recurso o componente que limita la capacidad del sistema.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-NORMAL-08",
+        "certification": "ctpt",
+        "topic": "Modelo de carga",
+        "difficulty": "normal",
+        "q": "Los usuarios consultan productos, compran y realizan pagos con distintas frecuencias. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Patrones de uso, mezcla de transacciones y concurrencia esperada",
+          "Una única transacción repetida sin justificación",
+          "Solo el número total de pantallas"
+        ],
+        "correct": 0,
+        "why": "En este contexto, patrones de uso, mezcla de transacciones y concurrencia esperada.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-NORMAL-09",
+        "certification": "ctpt",
+        "topic": "Métricas",
+        "difficulty": "normal",
+        "q": "Una prueba muestra demoras y errores al aumentar usuarios. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Latencia, tasa de errores, throughput y uso de recursos",
+          "Únicamente el número de ramas de Git",
+          "Solo el tamaño de la tipografía"
+        ],
+        "correct": 0,
+        "why": "En este contexto, latencia, tasa de errores, throughput y uso de recursos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-NORMAL-10",
+        "certification": "ctpt",
+        "topic": "Criterio de aceptación",
+        "difficulty": "normal",
+        "q": "Se necesita acordar cuándo una prueba de carga se considera satisfactoria. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Solo como una opinión de un usuario",
+          "Como una afirmación genérica de que el sistema debe ser rápido",
+          "Con una métrica, umbral y condiciones de carga definidos"
+        ],
+        "correct": 2,
+        "why": "En este contexto, con una métrica, umbral y condiciones de carga definidos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      }
+    ],
+    "hard": [
+      {
+        "id": "ISTQB-CTPT-HARD-01",
+        "certification": "ctpt",
+        "topic": "Tiempo de respuesta",
+        "difficulty": "hard",
+        "q": "Un servicio debe responder en menos de dos segundos. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "El intervalo entre enviar la solicitud y recibir la respuesta",
+          "El espacio ocupado por los archivos de registro",
+          "El número total de usuarios registrados"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: El intervalo entre enviar la solicitud y recibir la respuesta.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-HARD-02",
+        "certification": "ctpt",
+        "topic": "Rendimiento de procesamiento",
+        "difficulty": "hard",
+        "q": "Un sistema procesa 800 transacciones por minuto. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "El número de defectos encontrados en pruebas funcionales",
+          "La temperatura del procesador",
+          "La cantidad de trabajo completado por unidad de tiempo"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: La cantidad de trabajo completado por unidad de tiempo.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-HARD-03",
+        "certification": "ctpt",
+        "topic": "Prueba de carga",
+        "difficulty": "hard",
+        "q": "Una tienda espera 2000 compradores simultáneos durante una promoción. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "La apariencia visual de la interfaz",
+          "El comportamiento bajo una carga esperada o representativa",
+          "Solo el funcionamiento sin usuarios"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: El comportamiento bajo una carga esperada o representativa.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-HARD-04",
+        "certification": "ctpt",
+        "topic": "Prueba de estrés",
+        "difficulty": "hard",
+        "q": "La cantidad de solicitudes aumenta más allá de la capacidad planificada. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Comprobar únicamente los colores del diseño",
+          "Medir solo el tiempo de compilación",
+          "Observar el comportamiento al superar los límites previstos"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: Observar el comportamiento al superar los límites previstos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-HARD-05",
+        "certification": "ctpt",
+        "topic": "Prueba de resistencia",
+        "difficulty": "hard",
+        "q": "Un servicio permanece bajo carga sostenida durante ocho horas. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Errores ortográficos en las etiquetas",
+          "Incompatibilidad exclusiva con un navegador",
+          "Degradación o consumo acumulativo de recursos con el tiempo"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: Degradación o consumo acumulativo de recursos con el tiempo.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-HARD-06",
+        "certification": "ctpt",
+        "topic": "Percentil",
+        "difficulty": "hard",
+        "q": "Se comparan percentiles de latencia de dos versiones de una API. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "El 95 % de las observaciones no supera aproximadamente 900 ms",
+          "El 95 % de las solicitudes falla",
+          "El promedio de todas las observaciones es exactamente 900 ms"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: El 95 % de las observaciones no supera aproximadamente 900 ms.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-HARD-07",
+        "certification": "ctpt",
+        "topic": "Cuello de botella",
+        "difficulty": "hard",
+        "q": "La CPU alcanza saturación mientras crece la cola de solicitudes. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Una pantalla sin texto alternativo",
+          "Un recurso o componente que limita la capacidad del sistema",
+          "Un defecto exclusivamente visual"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Un recurso o componente que limita la capacidad del sistema.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-HARD-08",
+        "certification": "ctpt",
+        "topic": "Modelo de carga",
+        "difficulty": "hard",
+        "q": "Los usuarios consultan productos, compran y realizan pagos con distintas frecuencias. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Una única transacción repetida sin justificación",
+          "Patrones de uso, mezcla de transacciones y concurrencia esperada",
+          "Solo el número total de pantallas"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Patrones de uso, mezcla de transacciones y concurrencia esperada.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-HARD-09",
+        "certification": "ctpt",
+        "topic": "Métricas",
+        "difficulty": "hard",
+        "q": "Una prueba muestra demoras y errores al aumentar usuarios. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Latencia, tasa de errores, throughput y uso de recursos",
+          "Solo el tamaño de la tipografía",
+          "Únicamente el número de ramas de Git"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: Latencia, tasa de errores, throughput y uso de recursos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTPT-HARD-10",
+        "certification": "ctpt",
+        "topic": "Criterio de aceptación",
+        "difficulty": "hard",
+        "q": "Se necesita acordar cuándo una prueba de carga se considera satisfactoria. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Solo como una opinión de un usuario",
+          "Como una afirmación genérica de que el sistema debe ser rápido",
+          "Con una métrica, umbral y condiciones de carga definidos"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: Con una métrica, umbral y condiciones de carga definidos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      }
+    ]
+  },
+  "ctact": {
+    "easy": [
+      {
+        "id": "ISTQB-CTACT-EASY-01",
+        "certification": "ctact",
+        "topic": "Criterio de aceptación",
+        "difficulty": "easy",
+        "q": "¿Qué describe un criterio de aceptación?",
+        "a": [
+          "La preferencia personal de un desarrollador",
+          "La cantidad de líneas de código escritas",
+          "Una condición verificable que debe cumplir una funcionalidad"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Una condición verificable que debe cumplir una funcionalidad.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-EASY-02",
+        "certification": "ctact",
+        "topic": "UAT",
+        "difficulty": "easy",
+        "q": "¿Cuál es el propósito de las pruebas de aceptación del usuario?",
+        "a": [
+          "Sustituir todas las pruebas unitarias",
+          "Medir únicamente el uso de memoria",
+          "Evaluar si la solución satisface necesidades y procesos del negocio"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Evaluar si la solución satisface necesidades y procesos del negocio.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-EASY-03",
+        "certification": "ctact",
+        "topic": "Colaboración",
+        "difficulty": "easy",
+        "q": "¿Por qué deben colaborar analistas de negocio y testers?",
+        "a": [
+          "Para eliminar los requisitos no funcionales",
+          "Para aclarar reglas y construir criterios comprobables desde temprano",
+          "Para evitar toda comunicación con usuarios"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: Para aclarar reglas y construir criterios comprobables desde temprano.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-EASY-04",
+        "certification": "ctact",
+        "topic": "Escenarios",
+        "difficulty": "easy",
+        "q": "¿Qué caracteriza a un escenario de aceptación útil?",
+        "a": [
+          "Incluye solo detalles de implementación internos",
+          "Describe una situación de negocio con resultados observables",
+          "Se limita a repetir el título de la historia"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: Describe una situación de negocio con resultados observables.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-EASY-05",
+        "certification": "ctact",
+        "topic": "Regulatoria",
+        "difficulty": "easy",
+        "q": "¿Qué buscan las pruebas de aceptación regulatoria?",
+        "a": [
+          "Comprobar cumplimiento de obligaciones normativas aplicables",
+          "Garantizar que el sistema nunca cambie",
+          "Validar exclusivamente el estilo visual"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Comprobar cumplimiento de obligaciones normativas aplicables.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-EASY-06",
+        "certification": "ctact",
+        "topic": "Contractual",
+        "difficulty": "easy",
+        "q": "¿Qué evalúa la aceptación contractual?",
+        "a": [
+          "El cumplimiento de criterios pactados entre las partes",
+          "El gusto del equipo por el diseño",
+          "La velocidad de escritura del código"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: El cumplimiento de criterios pactados entre las partes.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-EASY-07",
+        "certification": "ctact",
+        "topic": "Alfa",
+        "difficulty": "easy",
+        "q": "¿Qué describe habitualmente una prueba alfa?",
+        "a": [
+          "Una revisión exclusiva del hardware del cliente",
+          "Una evaluación previa al lanzamiento en un entorno controlado",
+          "Una prueba obligatoria después de retirar el producto"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: Una evaluación previa al lanzamiento en un entorno controlado.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-EASY-08",
+        "certification": "ctact",
+        "topic": "Beta",
+        "difficulty": "easy",
+        "q": "¿Qué aporta una prueba beta?",
+        "a": [
+          "La sustitución automática de todos los criterios de aceptación",
+          "Una garantía de ausencia total de defectos",
+          "Retroalimentación de usuarios en condiciones cercanas al uso real"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Retroalimentación de usuarios en condiciones cercanas al uso real.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-EASY-09",
+        "certification": "ctact",
+        "topic": "Trazabilidad",
+        "difficulty": "easy",
+        "q": "¿Por qué relacionar requisitos con pruebas de aceptación?",
+        "a": [
+          "Para reducir artificialmente el número de pruebas",
+          "Para impedir la modificación de requisitos",
+          "Para evidenciar qué necesidades están cubiertas y cuáles faltan"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Para evidenciar qué necesidades están cubiertas y cuáles faltan.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-EASY-10",
+        "certification": "ctact",
+        "topic": "Ejemplos concretos",
+        "difficulty": "easy",
+        "q": "¿Qué ventaja tiene expresar reglas con ejemplos concretos?",
+        "a": [
+          "Permite detectar ambigüedades y acordar comportamientos esperados",
+          "Convierte cualquier requisito en una prueba de rendimiento",
+          "Evita la necesidad de conversar con interesados"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Permite detectar ambigüedades y acordar comportamientos esperados.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      }
+    ],
+    "normal": [
+      {
+        "id": "ISTQB-CTACT-NORMAL-01",
+        "certification": "ctact",
+        "topic": "Criterio de aceptación",
+        "difficulty": "normal",
+        "q": "Un usuario solicita aplicar descuentos a clientes elegibles. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "La preferencia personal de un desarrollador",
+          "Una condición verificable que debe cumplir una funcionalidad",
+          "La cantidad de líneas de código escritas"
+        ],
+        "correct": 1,
+        "why": "En este contexto, una condición verificable que debe cumplir una funcionalidad.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-NORMAL-02",
+        "certification": "ctact",
+        "topic": "UAT",
+        "difficulty": "normal",
+        "q": "Personal de ventas verifica un flujo de pedidos antes del lanzamiento. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Sustituir todas las pruebas unitarias",
+          "Evaluar si la solución satisface necesidades y procesos del negocio",
+          "Medir únicamente el uso de memoria"
+        ],
+        "correct": 1,
+        "why": "En este contexto, evaluar si la solución satisface necesidades y procesos del negocio.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-NORMAL-03",
+        "certification": "ctact",
+        "topic": "Colaboración",
+        "difficulty": "normal",
+        "q": "Una historia de usuario presenta una regla ambigua de aprobación. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Para evitar toda comunicación con usuarios",
+          "Para eliminar los requisitos no funcionales",
+          "Para aclarar reglas y construir criterios comprobables desde temprano"
+        ],
+        "correct": 2,
+        "why": "En este contexto, para aclarar reglas y construir criterios comprobables desde temprano.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-NORMAL-04",
+        "certification": "ctact",
+        "topic": "Escenarios",
+        "difficulty": "normal",
+        "q": "Se valida el reembolso de una compra cancelada. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Se limita a repetir el título de la historia",
+          "Incluye solo detalles de implementación internos",
+          "Describe una situación de negocio con resultados observables"
+        ],
+        "correct": 2,
+        "why": "En este contexto, describe una situación de negocio con resultados observables.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-NORMAL-05",
+        "certification": "ctact",
+        "topic": "Regulatoria",
+        "difficulty": "normal",
+        "q": "Una aplicación financiera debe conservar evidencias exigidas por normativa. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Comprobar cumplimiento de obligaciones normativas aplicables",
+          "Garantizar que el sistema nunca cambie",
+          "Validar exclusivamente el estilo visual"
+        ],
+        "correct": 0,
+        "why": "En este contexto, comprobar cumplimiento de obligaciones normativas aplicables.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-NORMAL-06",
+        "certification": "ctact",
+        "topic": "Contractual",
+        "difficulty": "normal",
+        "q": "Un proveedor entrega una integración sujeta a niveles de servicio acordados. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "El gusto del equipo por el diseño",
+          "El cumplimiento de criterios pactados entre las partes",
+          "La velocidad de escritura del código"
+        ],
+        "correct": 1,
+        "why": "En este contexto, el cumplimiento de criterios pactados entre las partes.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-NORMAL-07",
+        "certification": "ctact",
+        "topic": "Alfa",
+        "difficulty": "normal",
+        "q": "El equipo invita a usuarios seleccionados a probar una versión interna. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Una prueba obligatoria después de retirar el producto",
+          "Una evaluación previa al lanzamiento en un entorno controlado",
+          "Una revisión exclusiva del hardware del cliente"
+        ],
+        "correct": 1,
+        "why": "En este contexto, una evaluación previa al lanzamiento en un entorno controlado.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-NORMAL-08",
+        "certification": "ctact",
+        "topic": "Beta",
+        "difficulty": "normal",
+        "q": "Una aplicación se distribuye a un grupo externo antes del lanzamiento general. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Retroalimentación de usuarios en condiciones cercanas al uso real",
+          "Una garantía de ausencia total de defectos",
+          "La sustitución automática de todos los criterios de aceptación"
+        ],
+        "correct": 0,
+        "why": "En este contexto, retroalimentación de usuarios en condiciones cercanas al uso real.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-NORMAL-09",
+        "certification": "ctact",
+        "topic": "Trazabilidad",
+        "difficulty": "normal",
+        "q": "Un auditor solicita comprobar qué reglas del negocio fueron verificadas. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Para reducir artificialmente el número de pruebas",
+          "Para impedir la modificación de requisitos",
+          "Para evidenciar qué necesidades están cubiertas y cuáles faltan"
+        ],
+        "correct": 2,
+        "why": "En este contexto, para evidenciar qué necesidades están cubiertas y cuáles faltan.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-NORMAL-10",
+        "certification": "ctact",
+        "topic": "Ejemplos concretos",
+        "difficulty": "normal",
+        "q": "Un equipo discute cómo aplicar un cupón cuando hay dos promociones. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Convierte cualquier requisito en una prueba de rendimiento",
+          "Permite detectar ambigüedades y acordar comportamientos esperados",
+          "Evita la necesidad de conversar con interesados"
+        ],
+        "correct": 1,
+        "why": "En este contexto, permite detectar ambigüedades y acordar comportamientos esperados.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      }
+    ],
+    "hard": [
+      {
+        "id": "ISTQB-CTACT-HARD-01",
+        "certification": "ctact",
+        "topic": "Criterio de aceptación",
+        "difficulty": "hard",
+        "q": "Un usuario solicita aplicar descuentos a clientes elegibles. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "La cantidad de líneas de código escritas",
+          "Una condición verificable que debe cumplir una funcionalidad",
+          "La preferencia personal de un desarrollador"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Una condición verificable que debe cumplir una funcionalidad.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-HARD-02",
+        "certification": "ctact",
+        "topic": "UAT",
+        "difficulty": "hard",
+        "q": "Personal de ventas verifica un flujo de pedidos antes del lanzamiento. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Medir únicamente el uso de memoria",
+          "Evaluar si la solución satisface necesidades y procesos del negocio",
+          "Sustituir todas las pruebas unitarias"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Evaluar si la solución satisface necesidades y procesos del negocio.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-HARD-03",
+        "certification": "ctact",
+        "topic": "Colaboración",
+        "difficulty": "hard",
+        "q": "Una historia de usuario presenta una regla ambigua de aprobación. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Para eliminar los requisitos no funcionales",
+          "Para evitar toda comunicación con usuarios",
+          "Para aclarar reglas y construir criterios comprobables desde temprano"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: Para aclarar reglas y construir criterios comprobables desde temprano.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-HARD-04",
+        "certification": "ctact",
+        "topic": "Escenarios",
+        "difficulty": "hard",
+        "q": "Se valida el reembolso de una compra cancelada. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Se limita a repetir el título de la historia",
+          "Describe una situación de negocio con resultados observables",
+          "Incluye solo detalles de implementación internos"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Describe una situación de negocio con resultados observables.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-HARD-05",
+        "certification": "ctact",
+        "topic": "Regulatoria",
+        "difficulty": "hard",
+        "q": "Una aplicación financiera debe conservar evidencias exigidas por normativa. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Garantizar que el sistema nunca cambie",
+          "Comprobar cumplimiento de obligaciones normativas aplicables",
+          "Validar exclusivamente el estilo visual"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Comprobar cumplimiento de obligaciones normativas aplicables.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-HARD-06",
+        "certification": "ctact",
+        "topic": "Contractual",
+        "difficulty": "hard",
+        "q": "Un proveedor entrega una integración sujeta a niveles de servicio acordados. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "El cumplimiento de criterios pactados entre las partes",
+          "La velocidad de escritura del código",
+          "El gusto del equipo por el diseño"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: El cumplimiento de criterios pactados entre las partes.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-HARD-07",
+        "certification": "ctact",
+        "topic": "Alfa",
+        "difficulty": "hard",
+        "q": "El equipo invita a usuarios seleccionados a probar una versión interna. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Una prueba obligatoria después de retirar el producto",
+          "Una evaluación previa al lanzamiento en un entorno controlado",
+          "Una revisión exclusiva del hardware del cliente"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Una evaluación previa al lanzamiento en un entorno controlado.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-HARD-08",
+        "certification": "ctact",
+        "topic": "Beta",
+        "difficulty": "hard",
+        "q": "Una aplicación se distribuye a un grupo externo antes del lanzamiento general. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "La sustitución automática de todos los criterios de aceptación",
+          "Una garantía de ausencia total de defectos",
+          "Retroalimentación de usuarios en condiciones cercanas al uso real"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: Retroalimentación de usuarios en condiciones cercanas al uso real.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-HARD-09",
+        "certification": "ctact",
+        "topic": "Trazabilidad",
+        "difficulty": "hard",
+        "q": "Un auditor solicita comprobar qué reglas del negocio fueron verificadas. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Para evidenciar qué necesidades están cubiertas y cuáles faltan",
+          "Para impedir la modificación de requisitos",
+          "Para reducir artificialmente el número de pruebas"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: Para evidenciar qué necesidades están cubiertas y cuáles faltan.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTACT-HARD-10",
+        "certification": "ctact",
+        "topic": "Ejemplos concretos",
+        "difficulty": "hard",
+        "q": "Un equipo discute cómo aplicar un cupón cuando hay dos promociones. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Evita la necesidad de conversar con interesados",
+          "Permite detectar ambigüedades y acordar comportamientos esperados",
+          "Convierte cualquier requisito en una prueba de rendimiento"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Permite detectar ambigüedades y acordar comportamientos esperados.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      }
+    ]
+  },
+  "cttae": {
+    "easy": [
+      {
+        "id": "ISTQB-CTTAE-EASY-01",
+        "certification": "cttae",
+        "topic": "Arquitectura",
+        "difficulty": "easy",
+        "q": "¿Qué caracteriza a una arquitectura de automatización mantenible?",
+        "a": [
+          "Separar responsabilidades y favorecer componentes reutilizables",
+          "Duplicar selectores en todos los casos",
+          "Acoplar los casos a detalles visuales cambiantes"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Separar responsabilidades y favorecer componentes reutilizables.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-EASY-02",
+        "certification": "cttae",
+        "topic": "Selección",
+        "difficulty": "easy",
+        "q": "¿Qué factor debe considerarse al seleccionar pruebas para automatizar?",
+        "a": [
+          "Valor, riesgo, repetición y coste de mantenimiento",
+          "Solo el número de líneas del caso",
+          "Únicamente la preferencia del proveedor"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Valor, riesgo, repetición y coste de mantenimiento.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-EASY-03",
+        "certification": "cttae",
+        "topic": "Oráculos",
+        "difficulty": "easy",
+        "q": "¿Qué es un oráculo de prueba en automatización?",
+        "a": [
+          "Una fuente para determinar el resultado esperado",
+          "Un sistema que sustituye todos los requisitos",
+          "Un programa que genera defectos al azar"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Una fuente para determinar el resultado esperado.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-EASY-04",
+        "certification": "cttae",
+        "topic": "Datos de prueba",
+        "difficulty": "easy",
+        "q": "¿Qué práctica mejora la confiabilidad de datos de prueba automatizados?",
+        "a": [
+          "Usar siempre datos personales reales",
+          "Depender de registros compartidos que cambian continuamente",
+          "Preparar datos controlados y restaurar el estado necesario"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Preparar datos controlados y restaurar el estado necesario.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-EASY-05",
+        "certification": "cttae",
+        "topic": "CI/CD",
+        "difficulty": "easy",
+        "q": "¿Qué aporta integrar pruebas automatizadas a una canalización CI/CD?",
+        "a": [
+          "Retroalimentación frecuente sobre cambios integrados",
+          "Eliminar la necesidad de analizar fallos",
+          "Garantizar que cualquier despliegue sea seguro"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Retroalimentación frecuente sobre cambios integrados.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-EASY-06",
+        "certification": "cttae",
+        "topic": "Flakiness",
+        "difficulty": "easy",
+        "q": "¿Qué caracteriza a una prueba automatizada inestable?",
+        "a": [
+          "Siempre falla por un defecto reproducible",
+          "Puede aprobar o fallar sin cambios relevantes en el producto",
+          "Nunca utiliza datos de prueba"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: Puede aprobar o fallar sin cambios relevantes en el producto.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-EASY-07",
+        "certification": "cttae",
+        "topic": "Esperas",
+        "difficulty": "easy",
+        "q": "¿Qué práctica suele mejorar la sincronización en pruebas de interfaz?",
+        "a": [
+          "Desactivar las aserciones",
+          "Esperar condiciones observables en lugar de pausas fijas",
+          "Aumentar todas las pausas a un minuto"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: Esperar condiciones observables en lugar de pausas fijas.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-EASY-08",
+        "certification": "cttae",
+        "topic": "Mantenibilidad",
+        "difficulty": "easy",
+        "q": "¿Qué indicador sugiere un problema de mantenibilidad de scripts?",
+        "a": [
+          "La existencia de reportes de ejecución",
+          "La presencia de pruebas de API",
+          "Muchos cambios repetitivos ante una modificación menor de interfaz"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Muchos cambios repetitivos ante una modificación menor de interfaz.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-EASY-09",
+        "certification": "cttae",
+        "topic": "Infraestructura",
+        "difficulty": "easy",
+        "q": "¿Qué debe verificarse antes de confiar en la automatización?",
+        "a": [
+          "Solo el nombre comercial de la herramienta",
+          "La estabilidad y configuración del entorno y sus dependencias",
+          "Únicamente el color del tablero de resultados"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: La estabilidad y configuración del entorno y sus dependencias.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-EASY-10",
+        "certification": "cttae",
+        "topic": "Reporte",
+        "difficulty": "easy",
+        "q": "¿Qué debe comunicar un reporte de ejecución automatizada?",
+        "a": [
+          "Solo el porcentaje de casos ejecutados sin indicar estado",
+          "Únicamente el nombre del repositorio",
+          "Resultados, fallos, contexto y evidencias útiles para el diagnóstico"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Resultados, fallos, contexto y evidencias útiles para el diagnóstico.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      }
+    ],
+    "normal": [
+      {
+        "id": "ISTQB-CTTAE-NORMAL-01",
+        "certification": "cttae",
+        "topic": "Arquitectura",
+        "difficulty": "normal",
+        "q": "Una interfaz cambia con frecuencia y rompe numerosos scripts. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Acoplar los casos a detalles visuales cambiantes",
+          "Separar responsabilidades y favorecer componentes reutilizables",
+          "Duplicar selectores en todos los casos"
+        ],
+        "correct": 1,
+        "why": "En este contexto, separar responsabilidades y favorecer componentes reutilizables.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-NORMAL-02",
+        "certification": "cttae",
+        "topic": "Selección",
+        "difficulty": "normal",
+        "q": "El equipo debe decidir qué regresiones automatizar primero. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Solo el número de líneas del caso",
+          "Únicamente la preferencia del proveedor",
+          "Valor, riesgo, repetición y coste de mantenimiento"
+        ],
+        "correct": 2,
+        "why": "En este contexto, valor, riesgo, repetición y coste de mantenimiento.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-NORMAL-03",
+        "certification": "cttae",
+        "topic": "Oráculos",
+        "difficulty": "normal",
+        "q": "Un script necesita decidir si el importe calculado es correcto. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Un programa que genera defectos al azar",
+          "Un sistema que sustituye todos los requisitos",
+          "Una fuente para determinar el resultado esperado"
+        ],
+        "correct": 2,
+        "why": "En este contexto, una fuente para determinar el resultado esperado.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-NORMAL-04",
+        "certification": "cttae",
+        "topic": "Datos de prueba",
+        "difficulty": "normal",
+        "q": "Varias pruebas modifican el mismo cliente en paralelo. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Preparar datos controlados y restaurar el estado necesario",
+          "Usar siempre datos personales reales",
+          "Depender de registros compartidos que cambian continuamente"
+        ],
+        "correct": 0,
+        "why": "En este contexto, preparar datos controlados y restaurar el estado necesario.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-NORMAL-05",
+        "certification": "cttae",
+        "topic": "CI/CD",
+        "difficulty": "normal",
+        "q": "Una integración de código dispara pruebas en cada cambio. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Retroalimentación frecuente sobre cambios integrados",
+          "Eliminar la necesidad de analizar fallos",
+          "Garantizar que cualquier despliegue sea seguro"
+        ],
+        "correct": 0,
+        "why": "En este contexto, retroalimentación frecuente sobre cambios integrados.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-NORMAL-06",
+        "certification": "cttae",
+        "topic": "Flakiness",
+        "difficulty": "normal",
+        "q": "Un caso falla de forma intermitente por sincronización. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Puede aprobar o fallar sin cambios relevantes en el producto",
+          "Nunca utiliza datos de prueba",
+          "Siempre falla por un defecto reproducible"
+        ],
+        "correct": 0,
+        "why": "En este contexto, puede aprobar o fallar sin cambios relevantes en el producto.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-NORMAL-07",
+        "certification": "cttae",
+        "topic": "Esperas",
+        "difficulty": "normal",
+        "q": "Un botón aparece después de una solicitud asíncrona. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Aumentar todas las pausas a un minuto",
+          "Esperar condiciones observables en lugar de pausas fijas",
+          "Desactivar las aserciones"
+        ],
+        "correct": 1,
+        "why": "En este contexto, esperar condiciones observables en lugar de pausas fijas.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-NORMAL-08",
+        "certification": "cttae",
+        "topic": "Mantenibilidad",
+        "difficulty": "normal",
+        "q": "Un cambio de identificador obliga a editar decenas de archivos. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "La existencia de reportes de ejecución",
+          "Muchos cambios repetitivos ante una modificación menor de interfaz",
+          "La presencia de pruebas de API"
+        ],
+        "correct": 1,
+        "why": "En este contexto, muchos cambios repetitivos ante una modificación menor de interfaz.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-NORMAL-09",
+        "certification": "cttae",
+        "topic": "Infraestructura",
+        "difficulty": "normal",
+        "q": "Las pruebas fallan por servicios de apoyo no disponibles. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Solo el nombre comercial de la herramienta",
+          "La estabilidad y configuración del entorno y sus dependencias",
+          "Únicamente el color del tablero de resultados"
+        ],
+        "correct": 1,
+        "why": "En este contexto, la estabilidad y configuración del entorno y sus dependencias.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-NORMAL-10",
+        "certification": "cttae",
+        "topic": "Reporte",
+        "difficulty": "normal",
+        "q": "El equipo necesita distinguir un defecto real de un fallo de infraestructura. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Únicamente el nombre del repositorio",
+          "Solo el porcentaje de casos ejecutados sin indicar estado",
+          "Resultados, fallos, contexto y evidencias útiles para el diagnóstico"
+        ],
+        "correct": 2,
+        "why": "En este contexto, resultados, fallos, contexto y evidencias útiles para el diagnóstico.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      }
+    ],
+    "hard": [
+      {
+        "id": "ISTQB-CTTAE-HARD-01",
+        "certification": "cttae",
+        "topic": "Arquitectura",
+        "difficulty": "hard",
+        "q": "Una interfaz cambia con frecuencia y rompe numerosos scripts. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Acoplar los casos a detalles visuales cambiantes",
+          "Separar responsabilidades y favorecer componentes reutilizables",
+          "Duplicar selectores en todos los casos"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Separar responsabilidades y favorecer componentes reutilizables.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-HARD-02",
+        "certification": "cttae",
+        "topic": "Selección",
+        "difficulty": "hard",
+        "q": "El equipo debe decidir qué regresiones automatizar primero. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Valor, riesgo, repetición y coste de mantenimiento",
+          "Únicamente la preferencia del proveedor",
+          "Solo el número de líneas del caso"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: Valor, riesgo, repetición y coste de mantenimiento.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-HARD-03",
+        "certification": "cttae",
+        "topic": "Oráculos",
+        "difficulty": "hard",
+        "q": "Un script necesita decidir si el importe calculado es correcto. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Una fuente para determinar el resultado esperado",
+          "Un sistema que sustituye todos los requisitos",
+          "Un programa que genera defectos al azar"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: Una fuente para determinar el resultado esperado.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-HARD-04",
+        "certification": "cttae",
+        "topic": "Datos de prueba",
+        "difficulty": "hard",
+        "q": "Varias pruebas modifican el mismo cliente en paralelo. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Depender de registros compartidos que cambian continuamente",
+          "Preparar datos controlados y restaurar el estado necesario",
+          "Usar siempre datos personales reales"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Preparar datos controlados y restaurar el estado necesario.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-HARD-05",
+        "certification": "cttae",
+        "topic": "CI/CD",
+        "difficulty": "hard",
+        "q": "Una integración de código dispara pruebas en cada cambio. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Garantizar que cualquier despliegue sea seguro",
+          "Retroalimentación frecuente sobre cambios integrados",
+          "Eliminar la necesidad de analizar fallos"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Retroalimentación frecuente sobre cambios integrados.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-HARD-06",
+        "certification": "cttae",
+        "topic": "Flakiness",
+        "difficulty": "hard",
+        "q": "Un caso falla de forma intermitente por sincronización. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Siempre falla por un defecto reproducible",
+          "Nunca utiliza datos de prueba",
+          "Puede aprobar o fallar sin cambios relevantes en el producto"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: Puede aprobar o fallar sin cambios relevantes en el producto.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-HARD-07",
+        "certification": "cttae",
+        "topic": "Esperas",
+        "difficulty": "hard",
+        "q": "Un botón aparece después de una solicitud asíncrona. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Desactivar las aserciones",
+          "Esperar condiciones observables en lugar de pausas fijas",
+          "Aumentar todas las pausas a un minuto"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Esperar condiciones observables en lugar de pausas fijas.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-HARD-08",
+        "certification": "cttae",
+        "topic": "Mantenibilidad",
+        "difficulty": "hard",
+        "q": "Un cambio de identificador obliga a editar decenas de archivos. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "La existencia de reportes de ejecución",
+          "Muchos cambios repetitivos ante una modificación menor de interfaz",
+          "La presencia de pruebas de API"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Muchos cambios repetitivos ante una modificación menor de interfaz.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-HARD-09",
+        "certification": "cttae",
+        "topic": "Infraestructura",
+        "difficulty": "hard",
+        "q": "Las pruebas fallan por servicios de apoyo no disponibles. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Únicamente el color del tablero de resultados",
+          "La estabilidad y configuración del entorno y sus dependencias",
+          "Solo el nombre comercial de la herramienta"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: La estabilidad y configuración del entorno y sus dependencias.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      },
+      {
+        "id": "ISTQB-CTTAE-HARD-10",
+        "certification": "cttae",
+        "topic": "Reporte",
+        "difficulty": "hard",
+        "q": "El equipo necesita distinguir un defecto real de un fallo de infraestructura. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Solo el porcentaje de casos ejecutados sin indicar estado",
+          "Resultados, fallos, contexto y evidencias útiles para el diagnóstico",
+          "Únicamente el nombre del repositorio"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Resultados, fallos, contexto y evidencias útiles para el diagnóstico.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "2.0"
+      }
+    ]
+  },
+  "ctmat": {
+    "easy": [
+      {
+        "id": "ISTQB-CTMAT-EASY-01",
+        "certification": "ctmat",
+        "topic": "Tipos de aplicación",
+        "difficulty": "easy",
+        "q": "¿Cuál es una diferencia relevante entre aplicaciones nativas y web móviles?",
+        "a": [
+          "Las aplicaciones web siempre requieren instalación desde una tienda",
+          "Las nativas pueden utilizar APIs y capacidades específicas del sistema operativo",
+          "Las aplicaciones nativas nunca acceden a sensores"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: Las nativas pueden utilizar APIs y capacidades específicas del sistema operativo.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-EASY-02",
+        "certification": "ctmat",
+        "topic": "Fragmentación",
+        "difficulty": "easy",
+        "q": "¿Qué riesgo introduce la fragmentación de dispositivos móviles?",
+        "a": [
+          "Que las aplicaciones funcionen solo sin conexión",
+          "Diferencias de hardware, sistema operativo, pantalla y fabricante",
+          "Que todos los dispositivos tengan idéntico comportamiento"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: Diferencias de hardware, sistema operativo, pantalla y fabricante.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-EASY-03",
+        "certification": "ctmat",
+        "topic": "Conectividad",
+        "difficulty": "easy",
+        "q": "¿Qué situación debe contemplar una prueba de conectividad móvil?",
+        "a": [
+          "Cambios entre Wi-Fi y datos móviles, pérdida y recuperación de red",
+          "Exclusivamente el ancho de una pantalla",
+          "Solo una conexión estable de laboratorio"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Cambios entre Wi-Fi y datos móviles, pérdida y recuperación de red.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-EASY-04",
+        "certification": "ctmat",
+        "topic": "Permisos",
+        "difficulty": "easy",
+        "q": "¿Qué debe verificarse respecto a los permisos de una aplicación?",
+        "a": [
+          "Que todos los permisos estén concedidos permanentemente",
+          "Que la aplicación nunca solicite autorización",
+          "El comportamiento cuando el usuario concede o deniega permisos"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: El comportamiento cuando el usuario concede o deniega permisos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-EASY-05",
+        "certification": "ctmat",
+        "topic": "Interrupciones",
+        "difficulty": "easy",
+        "q": "¿Qué prueba es relevante para interrupciones del sistema móvil?",
+        "a": [
+          "Cambiar el color de fondo de la documentación",
+          "Reordenar las carpetas del repositorio",
+          "Recibir una llamada o notificación mientras se ejecuta una tarea"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Recibir una llamada o notificación mientras se ejecuta una tarea.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-EASY-06",
+        "certification": "ctmat",
+        "topic": "Instalación",
+        "difficulty": "easy",
+        "q": "¿Qué evalúan las pruebas de instalabilidad?",
+        "a": [
+          "Solo el diseño de la pantalla principal",
+          "Únicamente el rendimiento del servidor",
+          "Instalación, actualización y desinstalación en condiciones previstas"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Instalación, actualización y desinstalación en condiciones previstas.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-EASY-07",
+        "certification": "ctmat",
+        "topic": "Batería",
+        "difficulty": "easy",
+        "q": "¿Por qué se mide el consumo de batería en pruebas móviles?",
+        "a": [
+          "Porque determina directamente la corrección de los textos",
+          "Porque reemplaza todas las pruebas funcionales",
+          "Porque el uso excesivo de energía afecta la experiencia y autonomía"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Porque el uso excesivo de energía afecta la experiencia y autonomía.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-EASY-08",
+        "certification": "ctmat",
+        "topic": "Emuladores",
+        "difficulty": "easy",
+        "q": "¿Qué limitación puede tener un emulador frente a un dispositivo físico?",
+        "a": [
+          "Impedir cualquier prueba funcional",
+          "No reproducir fielmente todos los sensores, condiciones y comportamientos reales",
+          "No permitir instalar aplicaciones"
+        ],
+        "correct": 1,
+        "why": "El concepto correcto es: No reproducir fielmente todos los sensores, condiciones y comportamientos reales.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-EASY-09",
+        "certification": "ctmat",
+        "topic": "Accesibilidad",
+        "difficulty": "easy",
+        "q": "¿Qué debe considerarse en accesibilidad móvil?",
+        "a": [
+          "Solo el color del icono de la tienda",
+          "Únicamente la velocidad del procesador",
+          "Lectores de pantalla, tamaño de objetivos táctiles y orientación"
+        ],
+        "correct": 2,
+        "why": "El concepto correcto es: Lectores de pantalla, tamaño de objetivos táctiles y orientación.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-EASY-10",
+        "certification": "ctmat",
+        "topic": "Pruebas de campo",
+        "difficulty": "easy",
+        "q": "¿Qué aportan las pruebas de campo en móviles?",
+        "a": [
+          "Observación de la aplicación en redes y condiciones reales de uso",
+          "Sustituir toda la validación en laboratorio",
+          "Evitar registrar evidencias de fallos"
+        ],
+        "correct": 0,
+        "why": "El concepto correcto es: Observación de la aplicación en redes y condiciones reales de uso.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      }
+    ],
+    "normal": [
+      {
+        "id": "ISTQB-CTMAT-NORMAL-01",
+        "certification": "ctmat",
+        "topic": "Tipos de aplicación",
+        "difficulty": "normal",
+        "q": "Un equipo decide qué dispositivos y navegadores incluir en las pruebas. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Las aplicaciones nativas nunca acceden a sensores",
+          "Las nativas pueden utilizar APIs y capacidades específicas del sistema operativo",
+          "Las aplicaciones web siempre requieren instalación desde una tienda"
+        ],
+        "correct": 1,
+        "why": "En este contexto, las nativas pueden utilizar APIs y capacidades específicas del sistema operativo.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-NORMAL-02",
+        "certification": "ctmat",
+        "topic": "Fragmentación",
+        "difficulty": "normal",
+        "q": "Una aplicación falla únicamente en ciertas versiones de Android. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Que todos los dispositivos tengan idéntico comportamiento",
+          "Que las aplicaciones funcionen solo sin conexión",
+          "Diferencias de hardware, sistema operativo, pantalla y fabricante"
+        ],
+        "correct": 2,
+        "why": "En este contexto, diferencias de hardware, sistema operativo, pantalla y fabricante.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-NORMAL-03",
+        "certification": "ctmat",
+        "topic": "Conectividad",
+        "difficulty": "normal",
+        "q": "Una transferencia se interrumpe al entrar en un túnel. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Cambios entre Wi-Fi y datos móviles, pérdida y recuperación de red",
+          "Solo una conexión estable de laboratorio",
+          "Exclusivamente el ancho de una pantalla"
+        ],
+        "correct": 0,
+        "why": "En este contexto, cambios entre Wi-Fi y datos móviles, pérdida y recuperación de red.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-NORMAL-04",
+        "certification": "ctmat",
+        "topic": "Permisos",
+        "difficulty": "normal",
+        "q": "Una función de cámara se utiliza después de denegar el permiso. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Que todos los permisos estén concedidos permanentemente",
+          "El comportamiento cuando el usuario concede o deniega permisos",
+          "Que la aplicación nunca solicite autorización"
+        ],
+        "correct": 1,
+        "why": "En este contexto, el comportamiento cuando el usuario concede o deniega permisos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-NORMAL-05",
+        "certification": "ctmat",
+        "topic": "Interrupciones",
+        "difficulty": "normal",
+        "q": "Un usuario recibe una llamada durante un pago. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Cambiar el color de fondo de la documentación",
+          "Reordenar las carpetas del repositorio",
+          "Recibir una llamada o notificación mientras se ejecuta una tarea"
+        ],
+        "correct": 2,
+        "why": "En este contexto, recibir una llamada o notificación mientras se ejecuta una tarea.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-NORMAL-06",
+        "certification": "ctmat",
+        "topic": "Instalación",
+        "difficulty": "normal",
+        "q": "Se actualiza una aplicación conservando datos del usuario. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Únicamente el rendimiento del servidor",
+          "Instalación, actualización y desinstalación en condiciones previstas",
+          "Solo el diseño de la pantalla principal"
+        ],
+        "correct": 1,
+        "why": "En este contexto, instalación, actualización y desinstalación en condiciones previstas.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-NORMAL-07",
+        "certification": "ctmat",
+        "topic": "Batería",
+        "difficulty": "normal",
+        "q": "Una aplicación usa GPS continuamente en segundo plano. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Porque determina directamente la corrección de los textos",
+          "Porque el uso excesivo de energía afecta la experiencia y autonomía",
+          "Porque reemplaza todas las pruebas funcionales"
+        ],
+        "correct": 1,
+        "why": "En este contexto, porque el uso excesivo de energía afecta la experiencia y autonomía.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-NORMAL-08",
+        "certification": "ctmat",
+        "topic": "Emuladores",
+        "difficulty": "normal",
+        "q": "Se debe verificar precisión de GPS y consumo energético. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "No reproducir fielmente todos los sensores, condiciones y comportamientos reales",
+          "No permitir instalar aplicaciones",
+          "Impedir cualquier prueba funcional"
+        ],
+        "correct": 0,
+        "why": "En este contexto, no reproducir fielmente todos los sensores, condiciones y comportamientos reales.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-NORMAL-09",
+        "certification": "ctmat",
+        "topic": "Accesibilidad",
+        "difficulty": "normal",
+        "q": "Una persona utiliza lector de pantalla y navegación por gestos. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Lectores de pantalla, tamaño de objetivos táctiles y orientación",
+          "Solo el color del icono de la tienda",
+          "Únicamente la velocidad del procesador"
+        ],
+        "correct": 0,
+        "why": "En este contexto, lectores de pantalla, tamaño de objetivos táctiles y orientación.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-NORMAL-10",
+        "certification": "ctmat",
+        "topic": "Pruebas de campo",
+        "difficulty": "normal",
+        "q": "Un servicio de navegación funciona en laboratorio pero falla al desplazarse. ¿Qué enfoque responde directamente a esta necesidad?",
+        "a": [
+          "Observación de la aplicación en redes y condiciones reales de uso",
+          "Sustituir toda la validación en laboratorio",
+          "Evitar registrar evidencias de fallos"
+        ],
+        "correct": 0,
+        "why": "En este contexto, observación de la aplicación en redes y condiciones reales de uso.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      }
+    ],
+    "hard": [
+      {
+        "id": "ISTQB-CTMAT-HARD-01",
+        "certification": "ctmat",
+        "topic": "Tipos de aplicación",
+        "difficulty": "hard",
+        "q": "Un equipo decide qué dispositivos y navegadores incluir en las pruebas. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Las nativas pueden utilizar APIs y capacidades específicas del sistema operativo",
+          "Las aplicaciones nativas nunca acceden a sensores",
+          "Las aplicaciones web siempre requieren instalación desde una tienda"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: Las nativas pueden utilizar APIs y capacidades específicas del sistema operativo.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-HARD-02",
+        "certification": "ctmat",
+        "topic": "Fragmentación",
+        "difficulty": "hard",
+        "q": "Una aplicación falla únicamente en ciertas versiones de Android. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Que las aplicaciones funcionen solo sin conexión",
+          "Diferencias de hardware, sistema operativo, pantalla y fabricante",
+          "Que todos los dispositivos tengan idéntico comportamiento"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Diferencias de hardware, sistema operativo, pantalla y fabricante.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-HARD-03",
+        "certification": "ctmat",
+        "topic": "Conectividad",
+        "difficulty": "hard",
+        "q": "Una transferencia se interrumpe al entrar en un túnel. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Cambios entre Wi-Fi y datos móviles, pérdida y recuperación de red",
+          "Solo una conexión estable de laboratorio",
+          "Exclusivamente el ancho de una pantalla"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: Cambios entre Wi-Fi y datos móviles, pérdida y recuperación de red.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-HARD-04",
+        "certification": "ctmat",
+        "topic": "Permisos",
+        "difficulty": "hard",
+        "q": "Una función de cámara se utiliza después de denegar el permiso. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Que la aplicación nunca solicite autorización",
+          "Que todos los permisos estén concedidos permanentemente",
+          "El comportamiento cuando el usuario concede o deniega permisos"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: El comportamiento cuando el usuario concede o deniega permisos.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-HARD-05",
+        "certification": "ctmat",
+        "topic": "Interrupciones",
+        "difficulty": "hard",
+        "q": "Un usuario recibe una llamada durante un pago. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Recibir una llamada o notificación mientras se ejecuta una tarea",
+          "Reordenar las carpetas del repositorio",
+          "Cambiar el color de fondo de la documentación"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: Recibir una llamada o notificación mientras se ejecuta una tarea.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-HARD-06",
+        "certification": "ctmat",
+        "topic": "Instalación",
+        "difficulty": "hard",
+        "q": "Se actualiza una aplicación conservando datos del usuario. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Solo el diseño de la pantalla principal",
+          "Únicamente el rendimiento del servidor",
+          "Instalación, actualización y desinstalación en condiciones previstas"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: Instalación, actualización y desinstalación en condiciones previstas.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-HARD-07",
+        "certification": "ctmat",
+        "topic": "Batería",
+        "difficulty": "hard",
+        "q": "Una aplicación usa GPS continuamente en segundo plano. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Porque el uso excesivo de energía afecta la experiencia y autonomía",
+          "Porque determina directamente la corrección de los textos",
+          "Porque reemplaza todas las pruebas funcionales"
+        ],
+        "correct": 0,
+        "why": "La decisión fundamentada es: Porque el uso excesivo de energía afecta la experiencia y autonomía.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-HARD-08",
+        "certification": "ctmat",
+        "topic": "Emuladores",
+        "difficulty": "hard",
+        "q": "Se debe verificar precisión de GPS y consumo energético. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "No permitir instalar aplicaciones",
+          "Impedir cualquier prueba funcional",
+          "No reproducir fielmente todos los sensores, condiciones y comportamientos reales"
+        ],
+        "correct": 2,
+        "why": "La decisión fundamentada es: No reproducir fielmente todos los sensores, condiciones y comportamientos reales.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-HARD-09",
+        "certification": "ctmat",
+        "topic": "Accesibilidad",
+        "difficulty": "hard",
+        "q": "Una persona utiliza lector de pantalla y navegación por gestos. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Únicamente la velocidad del procesador",
+          "Lectores de pantalla, tamaño de objetivos táctiles y orientación",
+          "Solo el color del icono de la tienda"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Lectores de pantalla, tamaño de objetivos táctiles y orientación.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      },
+      {
+        "id": "ISTQB-CTMAT-HARD-10",
+        "certification": "ctmat",
+        "topic": "Pruebas de campo",
+        "difficulty": "hard",
+        "q": "Un servicio de navegación funciona en laboratorio pero falla al desplazarse. Durante la revisión del riesgo, ¿qué decisión está mejor fundamentada?",
+        "a": [
+          "Sustituir toda la validación en laboratorio",
+          "Observación de la aplicación en redes y condiciones reales de uso",
+          "Evitar registrar evidencias de fallos"
+        ],
+        "correct": 1,
+        "why": "La decisión fundamentada es: Observación de la aplicación en redes y condiciones reales de uso.",
+        "sourceLanguage": "es",
+        "syllabusVersion": "1.0"
+      }
+    ]
+  }
+}
