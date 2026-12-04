@@ -197,3 +197,10 @@ body.trailer-open{overflow:hidden}
 /* Ajuste solicitado: mitad de separación superior en página de precios */
 .pricing-page{padding-top:clamp(36px,4vw,48px)}
 @media(max-width:900px){.pricing-page{padding-top:42px}}
+
+@media(max-width: 760px){.game-actions{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%}.game-actions>a{width:100%;box-sizing:border-box;justify-content:center;text-align:center}.site-tools{flex-wrap:wrap;max-width:100%}}
+
+/* Header: controls remain visible independently of collapsed navigation. */
+.topbar .site-tools{display:flex;flex-wrap:nowrap;align-items:center;max-width:100%;min-width:0}.topbar .site-tools select{max-width:145px;min-width:0}.topbar .a11y-panel[hidden]{display:none!important}
+@media(max-width:900px){.topbar .brand{order:0;min-width:0}.topbar .mobile-menu-toggle{order:1}.topbar .site-tools{order:2;margin-left:auto}.topbar nav#site-navigation{order:3}.topbar .a11y-panel{max-width:calc(100vw - 28px)}}
+@media(max-width:520px){.topbar .site-tools{flex-basis:100%;justify-content:flex-end}.topbar .site-tools select{max-width:45vw}}

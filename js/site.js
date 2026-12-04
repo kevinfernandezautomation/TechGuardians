@@ -12,11 +12,14 @@ fr:{story:'Histoire',chapters:'Chapitres',movie:'Film',game:'Jeu vidéo',read:'L
  ja:{story:'ストーリー',chapters:'チャプター',movie:'映画',game:'ゲーム',read:'今すぐ読む',pricing:'料金',access:'アクセシビリティ',theme:'ライト/ダーク',pay:'支払う',monthly:'月額',annual:'年額',perMonth:'月',perYear:'年',plans:'アクセスプラン',planLead:'TECH GUARDIANS と公開コンテンツへのデジタルアクセス。',checkout:'決済サービス接続後に支払いを利用できます。'}
 };
 for(const [key,value] of Object.entries(dict)) value.manga=({ja:"漫画","zh-CN":"漫画"})[key]||"Manga";
-let lang=localStorage.getItem('tg-lang')||'es';
+const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+let lang=storage.get('tg-lang')||'es';
+if(!dict[lang])lang='es';
 function t(k){return (dict[lang]||dict.es)[k]||k}
-function applyLang(){root.lang=lang; const animeButton=D.querySelector('[data-anime-label]');if(animeButton)animeButton.textContent=({es:'Ver anime',en:'Watch anime',pt:'Ver anime',ja:'アニメを見る','zh-CN':'观看动画',id:'Tonton anime'}[lang]||'Ver anime'); D.querySelectorAll('[data-i18n]').forEach(x=>x.textContent=t(x.dataset.i18n)); const sel=D.querySelector('#langSelect');if(sel)sel.value=lang;localStorage.setItem('tg-lang',lang)}
-function setTheme(v){root.dataset.theme=v;localStorage.setItem('tg-theme',v)}
-setTheme(localStorage.getItem('tg-theme')||'dark');
+function applyLang(){root.lang=lang; const animeButton=D.querySelector('[data-anime-label]');if(animeButton)animeButton.textContent=({es:'Ver anime',en:'Watch anime',pt:'Ver anime',ja:'アニメを見る','zh-CN':'观看动画',id:'Tonton anime'}[lang]||'Ver anime'); D.querySelectorAll('[data-i18n]').forEach(x=>x.textContent=t(x.dataset.i18n)); const sel=D.querySelector('#langSelect');if(sel)sel.value=lang;storage.set('tg-lang',lang)}
+function setTheme(v){root.dataset.theme=v;storage.set('tg-theme',v)}
+setTheme(storage.get('tg-theme')||'dark');
+if(D.querySelector('.site-tools'))return;
 const tools=D.createElement('div');tools.className='site-tools';tools.innerHTML=`<button id="themeToggle" aria-label="${t('theme')}" title="${t('theme')}">◐</button><button id="a11yToggle" aria-expanded="false" aria-controls="a11yPanel">♿ <span data-i18n="access">${t('access')}</span></button><select id="langSelect" aria-label="Idioma"><option value="es">ES</option><option value="en">EN</option><option value="pt">PT</option><option value="ja">日本語</option><option value="fr">FR</option><option value="de">🇩🇪 Deutsch</option><option value="it">🇮🇹 Italiano</option><option value="zh-CN">🇨🇳 简体中文</option><option value="id">🇮🇩 Bahasa Indonesia</option></select>`;(D.querySelector('.topbar')||D.body).append(tools);
 const panel=D.createElement('div');panel.id='a11yPanel';panel.className='a11y-panel';panel.hidden=true;panel.innerHTML=`<strong data-i18n="access">${t('access')}</strong><button data-a11y="font">A+ Texto</button><button data-a11y="contrast">◩ Contraste</button><button data-a11y="links">🔗 Enlaces</button><button data-a11y="motion">⏸ Movimiento</button><button data-a11y="reset">↺ Restablecer</button>`;(D.querySelector('.topbar')||D.body).append(panel);
 D.querySelector('#themeToggle').onclick=()=>setTheme(root.dataset.theme==='dark'?'light':'dark');

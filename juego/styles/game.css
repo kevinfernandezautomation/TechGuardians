@@ -103,3 +103,15 @@
 .selector.language-flags{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:8px;align-items:stretch;width:100%}
 .language-flags button{display:flex;justify-content:flex-start;align-items:center;gap:9px;min-height:52px;width:100%;text-align:left;padding:8px 10px;white-space:normal}
 .language-flags .flag-icon{width:38px;height:26px;object-fit:contain;margin:0;flex:0 0 38px}
+
+.portal-message{position:absolute;top:26%;left:4%;right:4%;z-index:3;text-align:center;color:#ffe28a;background:#071525dd;border-radius:8px;padding:6px;font-size:clamp(11px,2.5vw,16px);overflow-wrap:anywhere;pointer-events:none}.portal-message[hidden]{display:none!important}.start-adventure{display:flex!important;align-items:center;justify-content:space-between;gap:12px}.start-adventure::after{content:"▶"}@media(max-width:760px){.start-adventure{width:100%;min-height:48px}.panel .actions:has(.start-adventure){display:grid;grid-template-columns:1fr}}.controls.force-touch:not(.hide-touch-controls){display:flex!important}
+
+/* Stable header regardless of input mode; avoid expensive animated HUD shadows on phones. */
+.top{margin:0 auto;flex:0 0 auto;width:100%;align-content:center}.physical-input .top{flex:0 0 auto}.physical-input .shell{margin-top:0}.physical-input .controls{display:none!important}@media(max-width:760px){.portal-open-hud{animation:none!important;box-shadow:none!important}.portal-open-hud img{animation:none!important}.top{margin:0 auto!important;flex-shrink:0!important}.shell{margin-top:0!important}}
+
+/* Guided setup: one step at a time. */
+#panel [hidden]{display:none!important}.wizard-progress{font-size:clamp(1rem,3vw,1.4rem);margin:12px 0}.wizard-nav{display:flex;gap:12px;justify-content:space-between}.wizard-nav button{flex:1;min-height:44px}.wizard-nav button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* Landscape viewport fit, without hiding gameplay controls or the setup wizard. */
+#tg-fullscreen{background:#122945;color:#d7f5ff;border:1px solid #5b9bb5;border-radius:9px;min-width:44px;min-height:36px;font-size:20px;cursor:pointer} #tg-fullscreen:focus-visible{outline:3px solid #fff}
+body.tg-landscape-fit,body.tg-manual-fit,html:fullscreen body{height:100dvh;min-height:0;display:flex;flex-direction:column;overflow:hidden} :is(body.tg-landscape-fit,body.tg-manual-fit,html:fullscreen body) .shell{flex:1 1 0;min-height:0;width:min(100%,1800px)!important;max-width:100%!important;aspect-ratio:auto;margin:0 auto!important} :is(body.tg-landscape-fit,body.tg-manual-fit,html:fullscreen body) .shell canvas{width:100%!important;height:100%!important;object-fit:contain;position:static!important} :is(body.tg-landscape-fit,body.tg-manual-fit,html:fullscreen body) .controls{flex:0 0 auto;margin:0 auto;padding:3px 6px} :is(body.tg-landscape-fit,body.tg-manual-fit,html:fullscreen body) .top{flex:0 0 auto;padding:3px 8px} :is(body.tg-landscape-fit,body.tg-manual-fit,html:fullscreen body) .foot{display:none} 
