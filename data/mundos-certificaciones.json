@@ -13,15 +13,175 @@
       },
       "certifications": [
         {
-          "name": "Microsoft Power BI Data Analyst (PL-300)",
+          "name": "DP-900 Azure Data Fundamentals",
           "issuer": "Microsoft",
-          "url": "https://learn.microsoft.com/credentials/certifications/power-bi-data-analyst-associate/"
+          "url": "https://learn.microsoft.com/credentials/"
+        },
+        {
+          "name": "PL-300 Power BI Data Analyst Associate",
+          "issuer": "Microsoft",
+          "url": "https://learn.microsoft.com/credentials/"
+        },
+        {
+          "name": "DP-300 Azure Database Administrator Associate",
+          "issuer": "Microsoft",
+          "url": "https://learn.microsoft.com/credentials/"
+        },
+        {
+          "name": "DP-600 Fabric Analytics Engineer Associate",
+          "issuer": "Microsoft",
+          "url": "https://learn.microsoft.com/credentials/"
+        },
+        {
+          "name": "DP-700 Fabric Data Engineer Associate",
+          "issuer": "Microsoft",
+          "url": "https://learn.microsoft.com/credentials/"
+        },
+        {
+          "name": "Data+",
+          "issuer": "CompTIA",
+          "url": "https://www.comptia.org/certifications"
+        },
+        {
+          "name": "DataSys+",
+          "issuer": "CompTIA",
+          "url": "https://www.comptia.org/certifications"
+        },
+        {
+          "name": "DataX",
+          "issuer": "CompTIA",
+          "url": "https://www.comptia.org/certifications"
+        },
+        {
+          "name": "Google Cloud Associate Data Practitioner",
+          "issuer": "Google",
+          "url": "https://cloud.google.com/learn/certification"
+        },
+        {
+          "name": "Google Cloud Professional Data Engineer",
+          "issuer": "Google",
+          "url": "https://cloud.google.com/learn/certification"
+        },
+        {
+          "name": "Google Data Analytics Professional Certificate",
+          "issuer": "Google",
+          "url": "https://grow.google/certificates/"
+        },
+        {
+          "name": "Google Advanced Data Analytics Professional Certificate",
+          "issuer": "Google",
+          "url": "https://grow.google/certificates/"
+        },
+        {
+          "name": "Google Business Intelligence Professional Certificate",
+          "issuer": "Google",
+          "url": "https://grow.google/certificates/"
+        },
+        {
+          "name": "CDMP Associate",
+          "issuer": "DAMA",
+          "url": "https://cdmp.info/"
+        },
+        {
+          "name": "CDMP Practitioner",
+          "issuer": "DAMA",
+          "url": "https://cdmp.info/"
+        },
+        {
+          "name": "CDMP Master",
+          "issuer": "DAMA",
+          "url": "https://cdmp.info/"
+        },
+        {
+          "name": "IBM Data Science Professional Certificate",
+          "issuer": "IBM",
+          "url": "https://www.ibm.com/training/"
+        },
+        {
+          "name": "Oracle Database SQL Certified Associate",
+          "issuer": "Oracle",
+          "url": "https://education.oracle.com/"
+        },
+        {
+          "name": "Tableau Certified Data Analyst",
+          "issuer": "Tableau",
+          "url": "https://www.tableau.com/learn/certification"
+        },
+        {
+          "name": "AWS Data Engineer Associate (DEA-C01)",
+          "issuer": "AWS",
+          "url": "https://aws.amazon.com/certification/"
+        },
+        {
+          "name": "Databricks Data Engineer Associate",
+          "issuer": "Databricks",
+          "url": "https://www.databricks.com/learn/certification"
+        },
+        {
+          "name": "Databricks Data Engineer Professional",
+          "issuer": "Databricks",
+          "url": "https://www.databricks.com/learn/certification"
+        },
+        {
+          "name": "SnowPro Core",
+          "issuer": "Snowflake",
+          "url": "https://learn.snowflake.com/en/certifications/"
+        },
+        {
+          "name": "DAMA CDMP Associate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft DP-900",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft PL-300",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft DP-600",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft DP-700",
+          "status": "verify-provider"
+        },
+        {
+          "name": "CompTIA Data+",
+          "status": "verify-provider"
+        },
+        {
+          "name": "AWS Data Engineer Associate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Google Professional Data Engineer",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "freeCodeCamp",
         "url": "https://www.youtube.com/@freecodecamp"
-      }
+      },
+      "tools": [
+        "SQL",
+        "Python",
+        "Power BI",
+        "Tableau",
+        "Spark",
+        "dbt",
+        "Snowflake",
+        "Airflow"
+      ],
+      "roles": [
+        "Data Analyst",
+        "Data Engineer",
+        "Data Scientist",
+        "BI Analyst",
+        "Data Architect",
+        "Data Steward"
+      ]
     },
     {
       "id": "aero",
@@ -36,13 +196,149 @@
         {
           "name": "FAA Remote Pilot (Part 107)",
           "issuer": "FAA",
-          "url": "https://www.faa.gov/uas/commercial_operators"
+          "url": "https://www.faa.gov/"
+        },
+        {
+          "name": "FAA Private Pilot (PPL)",
+          "issuer": "FAA",
+          "url": "https://www.faa.gov/"
+        },
+        {
+          "name": "FAA Commercial Pilot (CPL)",
+          "issuer": "FAA",
+          "url": "https://www.faa.gov/"
+        },
+        {
+          "name": "FAA Airline Transport Pilot (ATP)",
+          "issuer": "FAA",
+          "url": "https://www.faa.gov/"
+        },
+        {
+          "name": "FAA Airframe & Powerplant (A&P)",
+          "issuer": "FAA",
+          "url": "https://www.faa.gov/"
+        },
+        {
+          "name": "EASA UAS A1/A3",
+          "issuer": "EASA",
+          "url": "https://www.easa.europa.eu/"
+        },
+        {
+          "name": "EASA UAS A2",
+          "issuer": "EASA",
+          "url": "https://www.easa.europa.eu/"
+        },
+        {
+          "name": "EASA Part-66 B1",
+          "issuer": "EASA",
+          "url": "https://www.easa.europa.eu/"
+        },
+        {
+          "name": "EASA Part-66 B2",
+          "issuer": "EASA",
+          "url": "https://www.easa.europa.eu/"
+        },
+        {
+          "name": "EASA PPL",
+          "issuer": "EASA",
+          "url": "https://www.easa.europa.eu/"
+        },
+        {
+          "name": "EASA CPL",
+          "issuer": "EASA",
+          "url": "https://www.easa.europa.eu/"
+        },
+        {
+          "name": "EASA ATPL",
+          "issuer": "EASA",
+          "url": "https://www.easa.europa.eu/"
+        },
+        {
+          "name": "IATA Aviation Fundamentals",
+          "issuer": "IATA",
+          "url": "https://www.iata.org/en/training/"
+        },
+        {
+          "name": "IATA Safety Management",
+          "issuer": "IATA",
+          "url": "https://www.iata.org/en/training/"
+        },
+        {
+          "name": "IATA Aviation Cyber Security",
+          "issuer": "IATA",
+          "url": "https://www.iata.org/en/training/"
+        },
+        {
+          "name": "INCOSE ASEP",
+          "issuer": "INCOSE",
+          "url": "https://www.incose.org/"
+        },
+        {
+          "name": "INCOSE CSEP",
+          "issuer": "INCOSE",
+          "url": "https://www.incose.org/"
+        },
+        {
+          "name": "INCOSE ESEP",
+          "issuer": "INCOSE",
+          "url": "https://www.incose.org/"
+        },
+        {
+          "name": "NCATT Aircraft Electronics Technician (AET)",
+          "issuer": "ASTM",
+          "url": "https://www.astm.org/"
+        },
+        {
+          "name": "ASQ Certified Quality Engineer (CQE)",
+          "issuer": "ASQ",
+          "url": "https://asq.org/cert"
+        },
+        {
+          "name": "AS9100 (standard / norma)",
+          "issuer": "IAQG",
+          "url": "https://iaqg.org/"
+        },
+        {
+          "name": "ACI Airport Operations",
+          "issuer": "ACI",
+          "url": "https://aci.aero/programs-and-services/global-training/"
+        },
+        {
+          "name": "FAA Remote Pilot Part 107 (licencia)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ASQ CQE",
+          "status": "verify-provider"
+        },
+        {
+          "name": "EASA Part-66 B2 (licencia)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IATA Aviation Fundamentals (formación)",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "FAA",
         "url": "https://www.youtube.com/@FAANews"
-      }
+      },
+      "tools": [
+        "MATLAB",
+        "Simulink",
+        "CATIA",
+        "ANSYS",
+        "FlightGear",
+        "QGroundControl"
+      ],
+      "roles": [
+        "Avionics Engineer",
+        "Aerospace Software Engineer",
+        "Drone Operator",
+        "Flight Systems Engineer",
+        "Aviation Safety Analyst"
+      ]
     },
     {
       "id": "robot",
@@ -55,15 +351,150 @@
       },
       "certifications": [
         {
+          "name": "Festo Fundamentals of Robotics (training)",
+          "issuer": "Festo",
+          "url": "https://www.festo.com/"
+        },
+        {
+          "name": "REC Foundation Robotics Certification",
+          "issuer": "REC Foundation",
+          "url": "https://recf.org/"
+        },
+        {
+          "name": "Robotics in Manufacturing Fundamentals (RMF)",
+          "issuer": "SME",
+          "url": "https://www.sme.org/"
+        },
+        {
+          "name": "SACA C-101 Industry 4.0 Core Operations",
+          "issuer": "SACA",
+          "url": "https://www.saca.org/smart-automation-certifications/"
+        },
+        {
+          "name": "SACA C-103 Robot System Operations",
+          "issuer": "SACA",
+          "url": "https://www.saca.org/smart-automation-certifications/"
+        },
+        {
+          "name": "SACA C-215 Robot System Operations 1",
+          "issuer": "SACA",
+          "url": "https://www.saca.org/smart-automation-certifications/"
+        },
+        {
+          "name": "SACA C-216 Robot Systems Integration 1",
+          "issuer": "SACA",
+          "url": "https://www.saca.org/smart-automation-certifications/"
+        },
+        {
+          "name": "SACA Robotics Specialist",
+          "issuer": "SACA",
+          "url": "https://www.saca.org/smart-automation-certifications/"
+        },
+        {
+          "name": "SACA Automation Systems Specialist",
+          "issuer": "SACA",
+          "url": "https://www.saca.org/smart-automation-certifications/"
+        },
+        {
+          "name": "ISA CAP Associate Certificate",
+          "issuer": "ISA",
+          "url": "https://www.isa.org/certification"
+        },
+        {
+          "name": "ISA CCST Level I",
+          "issuer": "ISA",
+          "url": "https://www.isa.org/certification"
+        },
+        {
           "name": "ISA Certified Automation Professional (CAP)",
           "issuer": "ISA",
           "url": "https://www.isa.org/certification"
+        },
+        {
+          "name": "A3 Certified Vision Professional Basic",
+          "issuer": "A3",
+          "url": "https://www.automate.org/a3/standards-and-certifications"
+        },
+        {
+          "name": "A3 Certified Vision Professional Advanced",
+          "issuer": "A3",
+          "url": "https://www.automate.org/a3/standards-and-certifications"
+        },
+        {
+          "name": "A3 Certified Motion Control Professional",
+          "issuer": "A3",
+          "url": "https://www.automate.org/a3/standards-and-certifications"
+        },
+        {
+          "name": "FANUC Certified Robot Operator",
+          "issuer": "FANUC",
+          "url": "https://www.fanucamerica.com/"
+        },
+        {
+          "name": "FANUC Certified Robot Technician",
+          "issuer": "FANUC",
+          "url": "https://www.fanucamerica.com/"
+        },
+        {
+          "name": "Universal Robots Core Training",
+          "issuer": "Universal Robots",
+          "url": "https://academy.universal-robots.com/"
+        },
+        {
+          "name": "Siemens Mechatronic Systems Certification Level 1",
+          "issuer": "Siemens",
+          "url": "https://www.sitrain-learning.siemens.com/"
+        },
+        {
+          "name": "Certified Machinery Safety Expert (CMSE)",
+          "issuer": "Pilz",
+          "url": "https://www.pilz.com/"
+        },
+        {
+          "name": "SACA C-103",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISA CAP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISA CCST",
+          "status": "verify-provider"
+        },
+        {
+          "name": "A3 CVP Basic",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Siemens Mechatronic Systems Level 1",
+          "status": "verify-provider"
+        },
+        {
+          "name": "CMSE",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "Arduino",
         "url": "https://www.youtube.com/@Arduino"
-      }
+      },
+      "tools": [
+        "ROS 2",
+        "Gazebo",
+        "MoveIt 2",
+        "OpenCV",
+        "Arduino",
+        "PLC",
+        "NVIDIA Isaac Sim"
+      ],
+      "roles": [
+        "Robotics Engineer",
+        "Mechatronics Engineer",
+        "PLC Programmer",
+        "Robot Technician",
+        "Computer Vision Engineer"
+      ]
     },
     {
       "id": "cyber",
@@ -84,12 +515,151 @@
           "name": "ISC2 Certified in Cybersecurity (CC)",
           "issuer": "ISC2",
           "url": "https://www.isc2.org/certifications/cc"
+        },
+        {
+          "name": "ISC2 CC",
+          "status": "verify-provider"
+        },
+        {
+          "name": "CompTIA Network+",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Cisco CCST Cybersecurity",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft SC-900",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Google Cybersecurity Professional Certificate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "EC-Council CCT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "INE eJPT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISC2 SSCP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "CompTIA CySA+",
+          "status": "verify-provider"
+        },
+        {
+          "name": "CompTIA PenTest+",
+          "status": "verify-provider"
+        },
+        {
+          "name": "EC-Council CEH",
+          "status": "verify-provider"
+        },
+        {
+          "name": "EC-Council CND",
+          "status": "verify-provider"
+        },
+        {
+          "name": "EC-Council CHFI",
+          "status": "verify-provider"
+        },
+        {
+          "name": "EC-Council CSA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft SC-200",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft SC-300",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Security Blue Team BTL1",
+          "status": "verify-provider"
+        },
+        {
+          "name": "GIAC GSEC",
+          "status": "verify-provider"
+        },
+        {
+          "name": "GIAC GCIH",
+          "status": "verify-provider"
+        },
+        {
+          "name": "OffSec OSCP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISC2 CISSP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISC2 CCSP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISC2 CSSLP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISACA CISA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISACA CISM",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISACA CRISC",
+          "status": "verify-provider"
+        },
+        {
+          "name": "AWS Security Specialty",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Google Professional Cloud Security Engineer",
+          "status": "verify-provider"
+        },
+        {
+          "name": "GIAC GICSP",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "Professor Messer",
         "url": "https://www.professormesser.com/"
-      }
+      },
+      "tools": [
+        "Wireshark",
+        "Wazuh",
+        "Splunk",
+        "Microsoft Sentinel",
+        "OWASP ZAP",
+        "Burp Suite",
+        "Nmap",
+        "YARA",
+        "Sigma",
+        "Trivy",
+        "SonarQube"
+      ],
+      "roles": [
+        "SOC Analyst",
+        "Security Engineer",
+        "Penetration Tester",
+        "Incident Responder",
+        "Digital Forensics Analyst",
+        "Cloud Security Engineer",
+        "Security Auditor",
+        "CISO"
+      ]
     },
     {
       "id": "qa",
@@ -125,12 +695,223 @@
           "name": "ISTQB CTAL-TAE — Test Automation Engineering",
           "issuer": "ISTQB",
           "url": "https://istqb.org/certifications/certified-tester-advanced-level-test-automation-engineering-ctal-tae/"
+        },
+        {
+          "name": "ISTQB CTAL-AT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTAL-TA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTAL-TTA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTAL-TM",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTAL-TAE",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-AI",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-GenAI",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-MAT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-QDO",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-TAS",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-AcT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-PT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-STE",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-STA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-UT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-DAT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-AuT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-GaMe",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-FT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTEL-TM",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTEL-ITP-ATP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTEL-ITP-ITPI",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTFL-AT (transición)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-ATT (transición)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-ATLaS (transición)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-MBT (transición)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-GT (transición)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-SEC (transición)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTEL-TM-SM (transición)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTEL-TM-OTM (transición)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTEL-TM-MTT (transición)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "TMMi Professional",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ASQ CSQE",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IAAP CPACC",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IAAP WAS",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IREB CPRE",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "Ministry of Testing",
         "url": "https://www.youtube.com/@MinistryOfTesting"
-      }
+      },
+      "tools": [
+        "Playwright",
+        "Selenium",
+        "Cypress",
+        "Appium",
+        "Robot Framework",
+        "Postman",
+        "REST Assured",
+        "Karate",
+        "Pact",
+        "k6",
+        "JMeter",
+        "Gatling",
+        "Locust",
+        "axe-core",
+        "Lighthouse",
+        "NVDA",
+        "OWASP ZAP",
+        "SonarQube",
+        "Jira",
+        "Xray",
+        "Zephyr",
+        "TestRail",
+        "Jenkins",
+        "GitHub Actions",
+        "Azure DevOps",
+        "pytest",
+        "JUnit",
+        "Cucumber",
+        "Applitools",
+        "Percy",
+        "OpenCV",
+        "Playwright Test Agents",
+        "Playwright MCP",
+        "OpenAI Agents SDK",
+        "LangGraph",
+        "CrewAI",
+        "AutoGen",
+        "DeepEval",
+        "Ragas",
+        "Promptfoo",
+        "MCP",
+        "QA Orchestrator Agent",
+        "Test Designer Agent",
+        "Automation Agent",
+        "Accessibility Agent",
+        "Performance Agent",
+        "Self-Healing Agent",
+        "AI Evaluation Agent"
+      ],
+      "roles": [
+        "QA Junior",
+        "QA Mid",
+        "QA Senior",
+        "QA Lead",
+        "Test Manager",
+        "Test Architect",
+        "Automation Engineer",
+        "Performance Engineer",
+        "Accessibility Tester",
+        "API Tester",
+        "Mobile QA Engineer",
+        "AI QA Engineer",
+        "QA Agent Engineer",
+        "Game Tester",
+        "Security Tester"
+      ]
     },
     {
       "id": "support",
@@ -146,12 +927,43 @@
           "name": "CompTIA A+",
           "issuer": "CompTIA",
           "url": "https://www.comptia.org/certifications/a"
+        },
+        {
+          "name": "CompTIA Network+",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Google IT Support Professional Certificate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ITIL Foundation",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft AZ-104",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "Professor Messer",
         "url": "https://www.professormesser.com/"
-      }
+      },
+      "tools": [
+        "ServiceNow",
+        "Jira Service Management",
+        "Windows",
+        "Linux",
+        "PowerShell",
+        "Intune",
+        "Wireshark"
+      ],
+      "roles": [
+        "Help Desk Technician",
+        "IT Support Engineer",
+        "Desktop Administrator",
+        "Service Desk Manager"
+      ]
     },
     {
       "id": "fullstack",
@@ -167,12 +979,54 @@
           "name": "AWS Certified Developer – Associate",
           "issuer": "AWS",
           "url": "https://aws.amazon.com/certification/certified-developer-associate/"
+        },
+        {
+          "name": "AWS Developer Associate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Oracle Java SE Developer",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft Azure Developer Associate (verificar vigencia)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "GitHub Foundations",
+          "status": "verify-provider"
+        },
+        {
+          "name": "CKAD",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "freeCodeCamp",
         "url": "https://www.youtube.com/@freecodecamp"
-      }
+      },
+      "tools": [
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "C#",
+        "Java",
+        "Go",
+        "PHP",
+        "React",
+        "Angular",
+        "Node.js",
+        "ASP.NET Core",
+        "PostgreSQL",
+        "Git"
+      ],
+      "roles": [
+        "Frontend Developer",
+        "Backend Developer",
+        "Fullstack Developer",
+        "Mobile Developer",
+        "Software Architect"
+      ]
     },
     {
       "id": "nano",
@@ -183,11 +1037,42 @@
         "en": "Understand nanoscale materials and their applications.",
         "fr": "Understand nanoscale materials and their applications."
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "ASQ CQE",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ASQ CQT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ASNT NDT Level II",
+          "status": "verify-provider"
+        },
+        {
+          "name": "INCOSE ASEP",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "MIT OpenCourseWare",
         "url": "https://www.youtube.com/@mitocw"
-      }
+      },
+      "tools": [
+        "COMSOL",
+        "LAMMPS",
+        "ImageJ",
+        "Gwyddion",
+        "MATLAB",
+        "Python"
+      ],
+      "roles": [
+        "Nanotechnology Engineer",
+        "Materials Scientist",
+        "Nanofabrication Technician",
+        "Computational Materials Scientist"
+      ]
     },
     {
       "id": "devops",
@@ -208,12 +1093,54 @@
           "name": "CKAD",
           "issuer": "CNCF",
           "url": "https://www.cncf.io/training/certification/ckad/"
+        },
+        {
+          "name": "CKA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "CKS",
+          "status": "verify-provider"
+        },
+        {
+          "name": "HashiCorp Terraform Associate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "AWS DevOps Engineer Professional",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Google Professional Cloud DevOps Engineer",
+          "status": "verify-provider"
+        },
+        {
+          "name": "GitHub Actions",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "TechWorld with Nana",
         "url": "https://www.youtube.com/@TechWorldwithNana"
-      }
+      },
+      "tools": [
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "GitHub Actions",
+        "GitLab CI",
+        "Terraform",
+        "Ansible",
+        "Argo CD",
+        "Prometheus"
+      ],
+      "roles": [
+        "DevOps Engineer",
+        "SRE",
+        "Platform Engineer",
+        "Cloud Engineer",
+        "Release Engineer"
+      ]
     },
     {
       "id": "scrum",
@@ -229,12 +1156,53 @@
           "name": "Professional Scrum Master I (PSM I)",
           "issuer": "Scrum.org",
           "url": "https://www.scrum.org/assessments/professional-scrum-master-i-certification"
+        },
+        {
+          "name": "Scrum.org PSM I",
+          "status": "verify-provider"
+        },
+        {
+          "name": "PSM II",
+          "status": "verify-provider"
+        },
+        {
+          "name": "PSM III",
+          "status": "verify-provider"
+        },
+        {
+          "name": "PSPO I",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Scrum Alliance CSM",
+          "status": "verify-provider"
+        },
+        {
+          "name": "PMI-ACP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "SAFe Agilist",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "Scrum.org",
         "url": "https://www.scrum.org/resources"
-      }
+      },
+      "tools": [
+        "Jira",
+        "Azure Boards",
+        "Trello",
+        "Miro",
+        "Confluence"
+      ],
+      "roles": [
+        "Scrum Master",
+        "Product Owner",
+        "Agile Coach",
+        "Delivery Manager"
+      ]
     },
     {
       "id": "ai",
@@ -250,12 +1218,49 @@
           "name": "AWS Certified AI Practitioner",
           "issuer": "AWS",
           "url": "https://aws.amazon.com/certification/certified-ai-practitioner/"
+        },
+        {
+          "name": "AWS AI Practitioner",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Google Generative AI Leader",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IAPP AIGP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Databricks Generative AI Engineer Associate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "NVIDIA Generative AI LLMs",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "IBM Technology",
         "url": "https://www.youtube.com/@IBMTechnology"
-      }
+      },
+      "tools": [
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "Hugging Face",
+        "LangGraph",
+        "CrewAI",
+        "OpenAI Agents SDK",
+        "Ragas"
+      ],
+      "roles": [
+        "AI Engineer",
+        "AI Product Manager",
+        "LLM Engineer",
+        "AI Agent Developer",
+        "AI Governance Specialist"
+      ]
     },
     {
       "id": "digital",
@@ -271,12 +1276,40 @@
           "name": "Google Analytics Certification",
           "issuer": "Google",
           "url": "https://skillshop.withgoogle.com/"
+        },
+        {
+          "name": "Google Ads Search Certification",
+          "status": "verify-provider"
+        },
+        {
+          "name": "HubSpot Digital Marketing (curso)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Adobe Certified Professional",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "Google Analytics",
         "url": "https://www.youtube.com/@GoogleAnalytics"
-      }
+      },
+      "tools": [
+        "GA4",
+        "Google Ads",
+        "Search Console",
+        "Looker Studio",
+        "WordPress",
+        "Canva",
+        "Figma"
+      ],
+      "roles": [
+        "Digital Marketing Analyst",
+        "SEO Specialist",
+        "UX Designer",
+        "Growth Marketer",
+        "Digital Strategist"
+      ]
     },
     {
       "id": "telecom",
@@ -297,12 +1330,39 @@
           "name": "Cisco CCNP Enterprise",
           "issuer": "Cisco",
           "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html"
+        },
+        {
+          "name": "Cisco CCNP Collaboration",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Juniper JNCIA-Junos",
+          "status": "verify-provider"
+        },
+        {
+          "name": "CompTIA Network+",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "Cisco",
         "url": "https://www.youtube.com/@Cisco"
-      }
+      },
+      "tools": [
+        "Wireshark",
+        "GNS3",
+        "Packet Tracer",
+        "Open5GS",
+        "MATLAB",
+        "Ansible"
+      ],
+      "roles": [
+        "Network Engineer",
+        "RF Engineer",
+        "Telecom Technician",
+        "5G Engineer",
+        "Network Architect"
+      ]
     },
     {
       "id": "quantum",
@@ -313,11 +1373,38 @@
         "en": "Explore qubits, gates and quantum circuits.",
         "fr": "Explore qubits, gates and quantum circuits."
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "IBM Quantum Developer (credencial histórica, verificar)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "INCOSE ASEP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "AWS Solutions Architect Associate (infraestructura cloud)",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "IBM Quantum Learning",
         "url": "https://quantum.cloud.ibm.com/learning"
-      }
+      },
+      "tools": [
+        "Qiskit",
+        "Cirq",
+        "PennyLane",
+        "Amazon Braket",
+        "QuTiP",
+        "Q#"
+      ],
+      "roles": [
+        "Quantum Software Developer",
+        "Quantum Research Engineer",
+        "Quantum Algorithm Scientist",
+        "Quantum Cloud Engineer"
+      ]
     },
     {
       "id": "process",
@@ -333,12 +1420,46 @@
           "name": "ASQ Six Sigma Green Belt",
           "issuer": "ASQ",
           "url": "https://asq.org/cert/six-sigma-green-belt"
+        },
+        {
+          "name": "ASQ CSSGB",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ASQ CSSBB",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ASQ CQE",
+          "status": "verify-provider"
+        },
+        {
+          "name": "UiPath Automation Developer Associate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ABPMP CBPP",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "IQPMI — Mapeo de Procesos (YouTube)",
         "url": "https://www.youtube.com/watch?v=hi_FL_ntZoo"
-      }
+      },
+      "tools": [
+        "Camunda",
+        "Bizagi",
+        "Celonis",
+        "UiPath",
+        "Power Automate",
+        "Visio"
+      ],
+      "roles": [
+        "Process Analyst",
+        "BPM Engineer",
+        "RPA Developer",
+        "Continuous Improvement Specialist"
+      ]
     },
     {
       "id": "english",
@@ -354,12 +1475,46 @@
           "name": "TOEIC",
           "issuer": "ETS",
           "url": "https://www.ets.org/toeic.html"
+        },
+        {
+          "name": "TOEIC (examen)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IELTS (examen)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Cambridge B2 First",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Cambridge C1 Advanced",
+          "status": "verify-provider"
+        },
+        {
+          "name": "TOEFL iBT (examen)",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "BBC Learning English",
         "url": "https://www.youtube.com/@bbclearningenglish"
-      }
+      },
+      "tools": [
+        "Anki",
+        "LanguageTool",
+        "Grammarly",
+        "DeepL",
+        "Moodle",
+        "Speech recognition"
+      ],
+      "roles": [
+        "Technical Writer",
+        "Technical Translator",
+        "IT English Trainer",
+        "Localization Specialist"
+      ]
     },
     {
       "id": "ml",
@@ -375,12 +1530,43 @@
           "name": "AWS Certified Machine Learning Engineer – Associate",
           "issuer": "AWS",
           "url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/"
+        },
+        {
+          "name": "AWS Machine Learning Engineer Associate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Google Professional Machine Learning Engineer",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Databricks Machine Learning Associate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Databricks Machine Learning Professional",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "freeCodeCamp",
         "url": "https://www.youtube.com/@freecodecamp"
-      }
+      },
+      "tools": [
+        "scikit-learn",
+        "PyTorch",
+        "TensorFlow",
+        "MLflow",
+        "Kubeflow",
+        "XGBoost",
+        "Jupyter"
+      ],
+      "roles": [
+        "ML Engineer",
+        "MLOps Engineer",
+        "Data Scientist",
+        "Applied Scientist"
+      ]
     },
     {
       "id": "startup",
@@ -391,11 +1577,42 @@
         "en": "Validate ideas and design innovative solutions.",
         "fr": "Validate ideas and design innovative solutions."
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "PMI CAPM",
+          "status": "verify-provider"
+        },
+        {
+          "name": "PMI PMP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Scrum.org PSPO I",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IIBA ECBA",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "Stanford Online",
         "url": "https://www.youtube.com/@stanfordonline"
-      }
+      },
+      "tools": [
+        "Lean Canvas",
+        "Miro",
+        "Notion",
+        "Figma",
+        "Stripe",
+        "Google Analytics"
+      ],
+      "roles": [
+        "Technology Entrepreneur",
+        "Product Manager",
+        "Innovation Analyst",
+        "Startup CTO"
+      ]
     },
     {
       "id": "governance",
@@ -411,12 +1628,41 @@
           "name": "COBIT Foundation",
           "issuer": "ISACA",
           "url": "https://www.isaca.org/credentialing/cobit-foundation"
+        },
+        {
+          "name": "ISACA CGEIT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISACA CRISC",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ITIL Foundation",
+          "status": "verify-provider"
+        },
+        {
+          "name": "TOGAF Enterprise Architecture Foundation",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "ISACA",
         "url": "https://www.youtube.com/@ISACA"
-      }
+      },
+      "tools": [
+        "ServiceNow",
+        "Archer",
+        "Power BI",
+        "Jira",
+        "LeanIX"
+      ],
+      "roles": [
+        "IT Governance Analyst",
+        "IT Risk Manager",
+        "Enterprise Architect",
+        "Technology Compliance Officer"
+      ]
     },
     {
       "id": "public",
@@ -427,11 +1673,42 @@
         "en": "Analyze transparency, ethics and public-sector collaboration.",
         "fr": "Analyze transparency, ethics and public-sector collaboration."
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "IAPP CIPP/E",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IAPP CIPM",
+          "status": "verify-provider"
+        },
+        {
+          "name": "PMI PMP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISACA CGEIT",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "UNESCO",
         "url": "https://www.youtube.com/@UNESCO"
-      }
+      },
+      "tools": [
+        "OpenGov",
+        "CKAN",
+        "Power BI",
+        "QGIS",
+        "Decidim",
+        "OpenRefine"
+      ],
+      "roles": [
+        "Digital Government Specialist",
+        "Public Policy Analyst",
+        "Civic Tech Developer",
+        "Government Data Analyst"
+      ]
     },
     {
       "id": "skills",
@@ -442,11 +1719,41 @@
         "en": "Strengthen leadership, collaboration and communication. Learning references: Irene Jara Ocampo and CPIC.",
         "fr": "Développer la communication, le travail en équipe et les compétences professionnelles. Références : Irene Jara Ocampo et CPIC."
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "PMI PMP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Scrum.org PSM I",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ICF Associate Certified Coach",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Prosci Change Management Certification",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "CPIC — Colegio de Profesionales en Informática y Computación",
         "url": "https://cpic.or.cr/"
-      }
+      },
+      "tools": [
+        "Miro",
+        "Microsoft Teams",
+        "Slack",
+        "Notion",
+        "Mentimeter"
+      ],
+      "roles": [
+        "Technical Team Lead",
+        "Agile Coach",
+        "Change Manager",
+        "Technology Facilitator"
+      ]
     },
     {
       "id": "fintech",
@@ -462,12 +1769,47 @@
           "name": "CAMS",
           "issuer": "ACAMS",
           "url": "https://www.acams.org/en/certifications/cams-certification"
+        },
+        {
+          "name": "ACAMS CAMS",
+          "status": "verify-provider"
+        },
+        {
+          "name": "GARP FRM",
+          "status": "verify-provider"
+        },
+        {
+          "name": "CFA (charter)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISACA CISA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "AWS Security Specialty",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "IBM Technology",
         "url": "https://www.youtube.com/@IBMTechnology"
-      }
+      },
+      "tools": [
+        "Python",
+        "SQL",
+        "Stripe",
+        "Plaid",
+        "FIX protocol",
+        "Hyperledger Fabric"
+      ],
+      "roles": [
+        "FinTech Engineer",
+        "Payments Engineer",
+        "Fraud Analyst",
+        "Quantitative Developer",
+        "RegTech Analyst"
+      ]
     },
     {
       "id": "gametech",
@@ -483,12 +1825,40 @@
           "name": "Unity Certified Associate",
           "issuer": "Unity",
           "url": "https://unity.com/products/unity-certifications"
+        },
+        {
+          "name": "Unity Certified Professional Programmer",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Adobe Certified Professional",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CT-GaMe",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "Unity",
         "url": "https://www.youtube.com/@unity"
-      }
+      },
+      "tools": [
+        "Unity",
+        "Unreal Engine",
+        "Godot",
+        "Blender",
+        "Aseprite",
+        "FMOD",
+        "Git"
+      ],
+      "roles": [
+        "Game Developer",
+        "Game Designer",
+        "Technical Artist",
+        "Game QA Tester",
+        "Gameplay Programmer"
+      ]
     },
     {
       "id": "recruiter",
@@ -504,12 +1874,38 @@
           "name": "SHRM-CP",
           "issuer": "SHRM",
           "url": "https://www.shrm.org/credentials/certification/shrm-cp"
+        },
+        {
+          "name": "SHRM-SCP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "HRCI PHR",
+          "status": "verify-provider"
+        },
+        {
+          "name": "HRCI SPHR",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "SHRM",
         "url": "https://www.youtube.com/@SHRM"
-      }
+      },
+      "tools": [
+        "LinkedIn Recruiter",
+        "Greenhouse",
+        "Lever",
+        "Workday",
+        "Excel",
+        "Power BI"
+      ],
+      "roles": [
+        "Technical Recruiter",
+        "Talent Sourcer",
+        "HRIS Analyst",
+        "People Analytics Specialist"
+      ]
     },
     {
       "id": "audit",
@@ -525,12 +1921,50 @@
           "name": "CISA",
           "issuer": "ISACA",
           "url": "https://www.isaca.org/credentialing/cisa"
+        },
+        {
+          "name": "ISACA CISA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISACA CRISC",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISACA CISM",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISACA AAIA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IIA CIA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IIA CRMA",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "ISACA",
         "url": "https://www.youtube.com/@ISACA"
-      }
+      },
+      "tools": [
+        "ACL Analytics",
+        "IDEA",
+        "Power BI",
+        "SQL",
+        "Archer",
+        "ServiceNow"
+      ],
+      "roles": [
+        "IT Auditor",
+        "Technology Risk Auditor",
+        "AI Auditor",
+        "Compliance Analyst"
+      ]
     },
     {
       "id": "xr",
@@ -546,12 +1980,35 @@
           "name": "Unity Certified Associate",
           "issuer": "Unity",
           "url": "https://unity.com/products/unity-certifications"
+        },
+        {
+          "name": "Unity Certified Professional Programmer",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Adobe Certified Professional",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "Unity",
         "url": "https://www.youtube.com/@unity"
-      }
+      },
+      "tools": [
+        "Unity",
+        "Unreal Engine",
+        "OpenXR",
+        "ARCore",
+        "ARKit",
+        "Blender",
+        "WebXR"
+      ],
+      "roles": [
+        "XR Developer",
+        "AR Engineer",
+        "VR Designer",
+        "Immersive UX Designer"
+      ]
     },
     {
       "id": "greentech",
@@ -567,12 +2024,38 @@
           "name": "LEED Green Associate",
           "issuer": "USGBC",
           "url": "https://www.usgbc.org/credentials/leed-green-associate"
+        },
+        {
+          "name": "LEED AP BD+C",
+          "status": "verify-provider"
+        },
+        {
+          "name": "AEE Certified Energy Manager",
+          "status": "verify-provider"
+        },
+        {
+          "name": "AEE Certified Energy Auditor",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "UNESCO",
         "url": "https://www.youtube.com/@UNESCO"
-      }
+      },
+      "tools": [
+        "EnergyPlus",
+        "OpenStudio",
+        "QGIS",
+        "RETScreen",
+        "Python",
+        "OpenLCA"
+      ],
+      "roles": [
+        "Sustainability Engineer",
+        "Carbon Data Analyst",
+        "Green Software Engineer",
+        "Energy Modeler"
+      ]
     },
     {
       "id": "biotech",
@@ -583,11 +2066,42 @@
         "en": "Understand bioprocesses, biosafety and quality.",
         "fr": "Understand bioprocesses, biosafety and quality."
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "ASQ CQE",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ASQ CQA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "RAPS RAC (Devices or Drugs)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ASCP MB (eligibility applies)",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "MIT OpenCourseWare",
         "url": "https://www.youtube.com/@mitocw"
-      }
+      },
+      "tools": [
+        "Biopython",
+        "BLAST",
+        "Galaxy",
+        "R",
+        "Benchling",
+        "Nextflow"
+      ],
+      "roles": [
+        "Bioinformatics Engineer",
+        "Biotech Data Scientist",
+        "Lab Automation Engineer",
+        "Computational Biologist"
+      ]
     },
     {
       "id": "sales",
@@ -603,12 +2117,41 @@
           "name": "HubSpot Academy Sales Software",
           "issuer": "HubSpot Academy",
           "url": "https://academy.hubspot.com/"
+        },
+        {
+          "name": "Salesforce Certified Administrator",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Salesforce Sales Cloud Consultant",
+          "status": "verify-provider"
+        },
+        {
+          "name": "HubSpot Sales Software (curso)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "AWS Cloud Practitioner",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "HubSpot",
         "url": "https://www.youtube.com/@HubSpot"
-      }
+      },
+      "tools": [
+        "Salesforce",
+        "HubSpot CRM",
+        "Dynamics 365",
+        "Power BI",
+        "Gong"
+      ],
+      "roles": [
+        "Solutions Engineer",
+        "Technical Sales Consultant",
+        "Sales Operations Analyst",
+        "Pre-sales Architect"
+      ]
     },
     {
       "id": "project",
@@ -624,12 +2167,50 @@
           "name": "CAPM",
           "issuer": "PMI",
           "url": "https://www.pmi.org/certifications/certified-associate-capm"
+        },
+        {
+          "name": "PMI CAPM",
+          "status": "verify-provider"
+        },
+        {
+          "name": "PMI PMP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "PMI-ACP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "PMI-RMP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "PRINCE2 Foundation",
+          "status": "verify-provider"
+        },
+        {
+          "name": "PRINCE2 Practitioner",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "PMI",
         "url": "https://www.youtube.com/@PMInstitute"
-      }
+      },
+      "tools": [
+        "Microsoft Project",
+        "Jira",
+        "Asana",
+        "Smartsheet",
+        "Monday.com",
+        "Power BI"
+      ],
+      "roles": [
+        "IT Project Manager",
+        "Program Manager",
+        "PMO Analyst",
+        "Technical Delivery Manager"
+      ]
     },
     {
       "id": "consulting",
@@ -645,12 +2226,46 @@
           "name": "ECBA",
           "issuer": "IIBA",
           "url": "https://www.iiba.org/business-analysis-certifications/ecba/"
+        },
+        {
+          "name": "IIBA ECBA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IIBA CCBA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IIBA CBAP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "TOGAF Enterprise Architecture Practitioner",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ITIL Foundation",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "IBM Technology",
         "url": "https://www.youtube.com/@IBMTechnology"
-      }
+      },
+      "tools": [
+        "Miro",
+        "Visio",
+        "Power BI",
+        "Excel",
+        "Archi",
+        "Jira"
+      ],
+      "roles": [
+        "IT Consultant",
+        "Business Analyst",
+        "Solutions Architect",
+        "Digital Transformation Consultant"
+      ]
     },
     {
       "id": "enterprise",
@@ -666,12 +2281,46 @@
           "name": "SAP Certified Associate",
           "issuer": "SAP",
           "url": "https://learning.sap.com/certifications"
+        },
+        {
+          "name": "SAP Certified Associate (seleccionar especialidad)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Oracle OCI Foundations Associate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Salesforce Administrator",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ServiceNow CSA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft PL-900",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "SAP",
         "url": "https://www.youtube.com/@SAP"
-      }
+      },
+      "tools": [
+        "SAP S/4HANA",
+        "Oracle ERP",
+        "Dynamics 365",
+        "Salesforce",
+        "ServiceNow",
+        "Odoo"
+      ],
+      "roles": [
+        "ERP Consultant",
+        "CRM Developer",
+        "Enterprise Architect",
+        "Integration Engineer"
+      ]
     },
     {
       "id": "iot",
@@ -687,12 +2336,43 @@
           "name": "Cisco CCNA",
           "issuer": "Cisco",
           "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+        },
+        {
+          "name": "CompTIA Network+",
+          "status": "verify-provider"
+        },
+        {
+          "name": "AWS Solutions Architect Associate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISA CCST",
+          "status": "verify-provider"
+        },
+        {
+          "name": "CKA",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "Arduino",
         "url": "https://www.youtube.com/@Arduino"
-      }
+      },
+      "tools": [
+        "MQTT",
+        "Node-RED",
+        "ESP32",
+        "Arduino",
+        "Raspberry Pi",
+        "ThingsBoard",
+        "Wireshark"
+      ],
+      "roles": [
+        "IoT Engineer",
+        "Embedded Developer",
+        "IoT Solutions Architect",
+        "Edge Computing Engineer"
+      ]
     },
     {
       "id": "training",
@@ -703,11 +2383,42 @@
         "en": "Design learning activities and assess technical learning.",
         "fr": "Design learning activities and assess technical learning."
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "ATD APTD",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ATD CPTD",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft Certified Educator",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTFL",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "UNESCO",
         "url": "https://www.youtube.com/@UNESCO"
-      }
+      },
+      "tools": [
+        "Moodle",
+        "H5P",
+        "Articulate Storyline",
+        "OBS Studio",
+        "GitHub Classroom",
+        "Canvas LMS"
+      ],
+      "roles": [
+        "Technical Trainer",
+        "Instructional Designer",
+        "Learning Technologist",
+        "Curriculum Developer"
+      ]
     },
     {
       "id": "medtech",
@@ -737,12 +2448,47 @@
           "name": "IEC 62304 — Norma de ciclo de vida de software médico",
           "issuer": "IEC",
           "url": "https://webstore.iec.ch/en/publication/22794"
+        },
+        {
+          "name": "ASQ CQE",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ASQ CQA",
+          "status": "verify-provider"
+        },
+        {
+          "name": "RAPS RAC Devices",
+          "status": "verify-provider"
+        },
+        {
+          "name": "AAMI Certified Biomedical Equipment Technician (CBET)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTFL",
+          "status": "verify-provider"
         }
       ],
       "resource": {
         "name": "U.S. FDA — Medical Devices",
         "url": "https://www.fda.gov/medical-devices"
-      }
+      },
+      "tools": [
+        "MATLAB",
+        "LabVIEW",
+        "FHIR",
+        "HL7",
+        "Python",
+        "Jira",
+        "3D Slicer"
+      ],
+      "roles": [
+        "Medical Software Engineer",
+        "Biomedical Engineer",
+        "Medical Device QA Engineer",
+        "Clinical Informatics Specialist"
+      ]
     },
     {
       "id": "sporttech",
@@ -752,11 +2498,43 @@
         "es": "Tecnología deportiva aplicada al fútbol, baloncesto, fútbol americano y béisbol.",
         "en": "Sports technology in soccer, basketball, American football and baseball."
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "NSCA CSCS",
+          "status": "verify-provider"
+        },
+        {
+          "name": "NSCA CPT",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ACSM Certified Exercise Physiologist",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft PL-300",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "Tecnología y reglas del fútbol",
         "url": "https://www.theifab.com/"
-      }
+      },
+      "tools": [
+        "Catapult",
+        "Hudl",
+        "Kinovea",
+        "Python",
+        "R",
+        "Power BI",
+        "Garmin Connect"
+      ],
+      "roles": [
+        "Sports Data Analyst",
+        "Performance Analyst",
+        "Sports Software Engineer",
+        "Biomechanics Analyst"
+      ]
     },
     {
       "id": "psytech",
@@ -766,11 +2544,42 @@
         "es": "Psicología digital e interacción humana",
         "en": "Digital psychology and human interaction"
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "BCIA Biofeedback Certification",
+          "status": "verify-provider"
+        },
+        {
+          "name": "BCIA Neurofeedback Certification",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IAPP CIPM (privacidad)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Microsoft PL-300",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "APA",
         "url": "https://www.apa.org/"
-      }
+      },
+      "tools": [
+        "PsychoPy",
+        "jsPsych",
+        "REDCap",
+        "R",
+        "Python",
+        "Qualtrics"
+      ],
+      "roles": [
+        "Digital Mental Health Developer",
+        "Psychometrics Analyst",
+        "Behavioral Data Scientist",
+        "UX Researcher"
+      ]
     },
     {
       "id": "safetytech",
@@ -780,11 +2589,42 @@
         "es": "Prevención tecnológica de riesgos laborales",
         "en": "Technology for occupational risk prevention"
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "BCSP ASP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "BCSP CSP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "NEBOSH International General Certificate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IOSH Managing Safely (curso)",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "NIOSH",
         "url": "https://www.cdc.gov/niosh/"
-      }
+      },
+      "tools": [
+        "SafetyCulture",
+        "Intelex",
+        "Enablon",
+        "Power BI",
+        "QGIS",
+        "IoT sensors"
+      ],
+      "roles": [
+        "Occupational Safety Technologist",
+        "EHS Data Analyst",
+        "Safety Systems Engineer",
+        "Industrial Risk Analyst"
+      ]
     },
     {
       "id": "legaltech",
@@ -794,11 +2634,42 @@
         "es": "Derecho digital y automatización jurídica",
         "en": "Digital law and legal automation"
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "IAPP CIPP/E",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IAPP CIPM",
+          "status": "verify-provider"
+        },
+        {
+          "name": "IAPP AIGP",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ACEDS CEDS",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "WIPO",
         "url": "https://www.wipo.int/"
-      }
+      },
+      "tools": [
+        "Relativity",
+        "Clio",
+        "DocuSign",
+        "Ironclad",
+        "Python",
+        "OCR"
+      ],
+      "roles": [
+        "Legal Technology Specialist",
+        "E-discovery Analyst",
+        "Legal Operations Analyst",
+        "Privacy Engineer"
+      ]
     },
     {
       "id": "edutech",
@@ -808,11 +2679,42 @@
         "es": "Docencia formal de informática y evaluación curricular",
         "en": "Formal computer science teaching and curriculum assessment"
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "Microsoft Certified Educator",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Google Certified Educator Level 1",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Google Certified Educator Level 2",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTFL",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "UNESCO",
         "url": "https://www.unesco.org/"
-      }
+      },
+      "tools": [
+        "Moodle",
+        "Google Classroom",
+        "Scratch",
+        "H5P",
+        "GitHub Classroom",
+        "Python"
+      ],
+      "roles": [
+        "EdTech Developer",
+        "Computing Teacher",
+        "Learning Analytics Specialist",
+        "Instructional Designer"
+      ]
     },
     {
       "id": "energy",
@@ -822,11 +2724,42 @@
         "es": "Generación, almacenamiento y distribución energética",
         "en": "Energy generation, storage and distribution"
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "AEE Certified Energy Manager",
+          "status": "verify-provider"
+        },
+        {
+          "name": "AEE Certified Energy Auditor",
+          "status": "verify-provider"
+        },
+        {
+          "name": "NABCEP PV Installation Professional",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISA CAP",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "IEA",
         "url": "https://www.iea.org/"
-      }
+      },
+      "tools": [
+        "OpenDSS",
+        "ETAP",
+        "EnergyPlus",
+        "MATLAB",
+        "SCADA",
+        "RETScreen"
+      ],
+      "roles": [
+        "Energy Systems Engineer",
+        "Smart Grid Engineer",
+        "Renewable Energy Analyst",
+        "SCADA Engineer"
+      ]
     },
     {
       "id": "geotechnology",
@@ -836,11 +2769,42 @@
         "es": "Análisis geoespacial y monitoreo terrestre",
         "en": "Geospatial analysis and Earth monitoring"
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "Esri ArcGIS Pro Foundation",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Esri ArcGIS Pro Associate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "GISP (GISCI)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ASPRS Certified Mapping Scientist",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "USGS",
         "url": "https://www.usgs.gov/"
-      }
+      },
+      "tools": [
+        "QGIS",
+        "ArcGIS Pro",
+        "PostGIS",
+        "GDAL",
+        "Google Earth Engine",
+        "GeoServer"
+      ],
+      "roles": [
+        "GIS Analyst",
+        "Geospatial Developer",
+        "Remote Sensing Scientist",
+        "Geospatial Data Engineer"
+      ]
     },
     {
       "id": "buildtech",
@@ -850,11 +2814,43 @@
         "es": "Arquitectura e ingeniería civil digital",
         "en": "Digital architecture and civil engineering"
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "Autodesk Certified Professional Revit for Architectural Design",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Autodesk Certified Professional AutoCAD",
+          "status": "verify-provider"
+        },
+        {
+          "name": "LEED Green Associate",
+          "status": "verify-provider"
+        },
+        {
+          "name": "buildingSMART Professional Certification Foundation",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "buildingSMART",
         "url": "https://www.buildingsmart.org/"
-      }
+      },
+      "tools": [
+        "Revit",
+        "AutoCAD",
+        "Civil 3D",
+        "Navisworks",
+        "Tekla",
+        "IFC",
+        "QGIS"
+      ],
+      "roles": [
+        "BIM Coordinator",
+        "Civil Technology Engineer",
+        "Digital Construction Specialist",
+        "Computational Designer"
+      ]
     },
     {
       "id": "musictech",
@@ -864,11 +2860,44 @@
         "es": "Producción musical y tecnología sonora",
         "en": "Music production and audio technology"
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "Avid Pro Tools User",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Avid Pro Tools Operator",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Dante Certification Level 1",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Dante Certification Level 2",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "MIDI Association",
         "url": "https://midi.org/"
-      }
+      },
+      "tools": [
+        "Pro Tools",
+        "Ableton Live",
+        "Logic Pro",
+        "REAPER",
+        "Audacity",
+        "FMOD",
+        "Wwise"
+      ],
+      "roles": [
+        "Audio Engineer",
+        "Music Producer",
+        "Audio Software Developer",
+        "Sound Designer",
+        "Game Audio Engineer"
+      ]
     },
     {
       "id": "actingtech",
@@ -878,11 +2907,95 @@
         "es": "Actuación, cine y teatro digital",
         "en": "Acting, cinema and digital theatre"
       },
-      "certifications": [],
+      "certifications": [
+        {
+          "name": "Adobe Certified Professional Premiere Pro",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Adobe Certified Professional After Effects",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Avid Media Composer User",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Unity Certified Associate",
+          "status": "verify-provider"
+        }
+      ],
       "resource": {
         "name": "Unreal Engine",
         "url": "https://www.unrealengine.com/"
-      }
+      },
+      "tools": [
+        "DaVinci Resolve",
+        "Premiere Pro",
+        "After Effects",
+        "Unreal Engine",
+        "Blender",
+        "OBS Studio",
+        "Motion capture"
+      ],
+      "roles": [
+        "Virtual Production Technician",
+        "Motion Capture Performer",
+        "Digital Filmmaker",
+        "VFX Artist",
+        "Technical Director"
+      ]
+    },
+    {
+      "id": "foodtech",
+      "index": 45,
+      "name": "FOOD TECH GUARDIANS",
+      "objective": {
+        "es": "Ciencia de alimentos, inocuidad, trazabilidad y producción sostenible",
+        "en": "Food science, safety, traceability and sustainable production"
+      },
+      "certifications": [
+        {
+          "name": "IFT Certified Food Scientist (CFS)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ASQ Certified HACCP Auditor (CHA)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ASQ CQE",
+          "status": "verify-provider"
+        },
+        {
+          "name": "FSPCA PCQI (formación)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISO 22000 Lead Auditor (credencial de proveedor)",
+          "status": "verify-provider"
+        }
+      ],
+      "resource": {
+        "name": "Codex Alimentarius",
+        "url": "https://www.fao.org/fao-who-codexalimentarius/"
+      },
+      "tools": [
+        "FoodLogiQ",
+        "TraceGains",
+        "LIMS",
+        "Python",
+        "Power BI",
+        "IoT temperature sensors",
+        "HACCP software"
+      ],
+      "roles": [
+        "Food Technology Engineer",
+        "Food Safety Analyst",
+        "Food Quality Engineer",
+        "Food Traceability Developer",
+        "Food Process Automation Engineer"
+      ]
     }
   ]
 }
