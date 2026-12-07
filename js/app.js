@@ -208,6 +208,7 @@ function updatePageVideoButton(){
 function playCurrentPageVideo(){
   const url=pageVideos[current];
   if(!url)return;
+  dismissVideoPrompt();
   window.open(url,'_blank','noopener,noreferrer');
 }
 

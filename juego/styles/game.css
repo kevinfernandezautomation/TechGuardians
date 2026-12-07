@@ -37,7 +37,7 @@
 .medals-hud{display:inline-flex;align-items:center;padding:5px 9px;border:1px solid #d5a84c;border-radius:12px;background:#071b32;color:#ffdf89;font-size:12px;font-weight:700;white-space:nowrap}.medal-summary{color:#fbd88d;font-weight:700;text-align:center}
 @media(min-width:1450px){.shell{max-width:min(96vw,1740px)!important;width:min(96vw,1740px)!important}.top{max-width:min(96vw,1740px)!important}.controls{max-width:min(96vw,1740px)!important}}
 @media(max-width:650px){.controls button{min-width:46px;min-height:46px}.language-flags button{font-size:1rem;min-height:52px}.guardian-detail-sprite{object-fit:contain}}
-.flag-icon{width:32px;height:22px;object-fit:cover;vertical-align:middle;margin-right:8px;border-radius:3px;border:1px solid #fff7}.language-flags button{font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:5px}#special-attack{border-color:#f8b951;background:linear-gradient(140deg,#43245e,#153d60);color:#fff;min-width:88px;font-size:12px}
+.flag-icon{width:32px;height:22px;object-fit:cover;vertical-align:middle;margin-right:8px;border-radius:0;border:0}.language-flags button{font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:5px}#special-attack{border-color:#f8b951;background:linear-gradient(140deg,#43245e,#153d60);color:#fff;min-width:88px;font-size:12px}
 .guardian-card img{object-fit:contain!important;object-position:center center!important;background:radial-gradient(circle at 50% 70%,#17477a,#06182f)}.guardian-detail-sprite{object-fit:contain!important;object-position:center!important}
 .guardian-selector .guardian-card{min-height:205px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:5px;padding:9px!important}
 .guardian-selector .guardian-card img{width:100%;height:142px!important;object-fit:contain!important;object-position:center bottom!important;border-radius:8px;background:radial-gradient(circle at 50% 70%,#205580,#071b32)}
@@ -102,7 +102,7 @@
 /* Responsive language grid: consistent flag and label alignment. */
 .selector.language-flags{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:8px;align-items:stretch;width:100%}
 .language-flags button{display:flex;justify-content:flex-start;align-items:center;gap:9px;min-height:52px;width:100%;text-align:left;padding:8px 10px;white-space:normal}
-.language-flags .flag-icon{width:38px;height:26px;object-fit:contain;margin:0;flex:0 0 38px}
+.language-flags .flag-icon{width:38px;height:26px;object-fit:contain;margin:0;flex:0 0 38px;border:0;border-radius:0;box-shadow:none;background:transparent}
 
 .portal-message{position:absolute;top:26%;left:4%;right:4%;z-index:3;text-align:center;color:#ffe28a;background:#071525dd;border-radius:8px;padding:6px;font-size:clamp(11px,2.5vw,16px);overflow-wrap:anywhere;pointer-events:none}.portal-message[hidden]{display:none!important}.start-adventure{display:flex!important;align-items:center;justify-content:space-between;gap:12px}.start-adventure::after{content:"▶"}@media(max-width:760px){.start-adventure{width:100%;min-height:48px}.panel .actions:has(.start-adventure){display:grid;grid-template-columns:1fr}}.controls.force-touch:not(.hide-touch-controls){display:flex!important}
 
@@ -118,3 +118,13 @@ body.tg-landscape-fit,body.tg-manual-fit,html:fullscreen body{height:100dvh;min-
 
 /* Wizard: sport selection and readable difficulty details */
 .sport-picker-field{display:grid;gap:8px;margin:0 0 12px;text-align:left}.sport-picker-field label{font-weight:700;color:#fff}.sport-picker-field select{width:100%;min-width:0;min-height:44px;padding:10px;border:1px solid #66dfff;border-radius:10px;background:#102b49;color:#fff;font:inherit}.difficulty-summary,.medal-summary{display:grid;gap:7px;text-align:left;padding:12px;border:1px solid #35618b;border-radius:12px}.difficulty-summary p,.medal-summary p{margin:0;line-height:1.5}.play-accessibility-help{line-height:1.6}
+
+.certification-picker .pathway-type,.certification-picker .pathway-options{display:grid;gap:8px;min-width:0}.certification-picker .pathway-options{border-top:1px solid #4e8bb2;padding-top:12px;margin-top:6px}#charge-indicator[hidden]{display:none!important}
+
+/* Full rectangular flags, without decorative outlines. */
+.language-flags button .flag-icon{width:38px;height:auto;aspect-ratio:3/2;object-fit:contain;object-position:center;border:0!important;outline:0!important;border-radius:0!important;box-shadow:none!important;padding:0;background:transparent;display:block;flex:0 0 38px}
+
+/* Preserve the native aspect ratio of every flag without cropping. */
+.language-flags button .flag-icon{width:38px;height:26px;aspect-ratio:auto;object-fit:contain;object-position:center;border:0!important;outline:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;}
+
+#panel .life-loss{color:#ff858d;font-weight:700;border-top:1px solid currentColor;padding-top:.65rem;margin:.65rem 0;}

@@ -18,8 +18,8 @@
   <meta name="twitter:title" content="TECH GUARDIANS — Manga Online | El Código del Mundo" />
   <meta name="twitter:description" content="TECH GUARDIANS: El Código del Mundo." />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"TECH GUARDIANS: El Código del Mundo","inLanguage":["es","en","pt","ja"],"genre":["Science fiction","Technology","Adventure"]}</script>
-  <link rel="stylesheet" href="styles/styles.css?v=20261204-r5" />
-</head>
+  <link rel="stylesheet" href="styles/styles.css?v=20261206repair1" />
+<link rel="icon" type="image/x-icon" href="tech-guardians.ico"></head>
 <body>
 <header class="topbar">
   <a class="brand" href="#inicio" aria-label="TECH GUARDIANS, inicio"><span>TECH GUARDIANS</span><small>EL CÓDIGO DEL MUNDO</small></a>
@@ -117,8 +117,7 @@
       <div><b>Página 1 · Video</b><span>Capítulo 1 — El día que el mundo se detuvo</span></div>
       <button id="closePageVideo" aria-label="Cerrar video">×</button>
     </div>
-    <video id="pageVideo" controls playsinline preload="metadata">
-      <source src="assets/video/chapter-01/page-01.mp4" type="video/mp4">
+    <video id="pageVideo" controls playsinline preload="none">
       Su navegador no puede reproducir este video.
     </video>
   </div>
@@ -134,8 +133,8 @@
  </div>
 </div>
 
-<script src="js/site.js?v=20261204-r5" defer></script>
-<script src="js/app.js" defer></script>
+<script src="js/site.js?v=20261206repair1" defer></script>
+<script src="js/app.js?v=20261206repair1" defer></script>
 <script>
 (()=>{const slides=[...document.querySelectorAll('.chapter-slide')],dots=[...document.querySelectorAll('[data-slide]')];let index=0;function display(n){index=Math.max(0,Math.min(slides.length-1,n));slides.forEach((slide,i)=>{slide.hidden=i!==index;slide.setAttribute('aria-hidden',String(i!==index))});dots.forEach((dot,i)=>{if(i===index)dot.setAttribute('aria-current','true');else dot.removeAttribute('aria-current')});document.getElementById('chapterPosition').textContent=`${index+1} de ${slides.length}`;document.getElementById('chapterPrev').disabled=index===0;document.getElementById('chapterNext').disabled=index===slides.length-1}document.getElementById('chapterPrev').onclick=()=>display(index-1);document.getElementById('chapterNext').onclick=()=>display(index+1);dots.forEach(dot=>dot.onclick=()=>display(Number(dot.dataset.slide)));display(0)})();
 </script><script>(()=>{if((localStorage.getItem('tg-lang')||'es')!=='fr')return;document.documentElement.lang='fr';const words={'Inicio':'Accueil','Videojuego':'Jeu vidéo','Escenarios':'Scénarios','Personajes':'Personnages','Mundos':'Mondes','Planes y precios':'Formules et tarifs','Conoce a los personajes':'Découvrez les personnages','Mundos y certificaciones':'Mondes et certifications','EL CÓDIGO DEL MUNDO':'LE CODE DU MONDE','Proyecto original · Manga digital · Videojuego interactivo · © 2026. Todos los derechos reservados.':'Projet original · Manga numérique · Jeu interactif · © 2026. Tous droits réservés.'};const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);const nodes=[];while(walker.nextNode()){const n=walker.currentNode;if(n.parentElement?.closest('script,style'))continue;nodes.push(n)}for(const n of nodes){const t=n.nodeValue.trim();if(words[t])n.nodeValue=n.nodeValue.replace(t,words[t])}})();</script></body>

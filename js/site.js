@@ -15,7 +15,8 @@ for(const [key,value] of Object.entries(dict)) value.manga=({ja:"漫画","zh-CN"
 const storage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 let lang=storage.get('tg-lang')||'es';
 if(!dict[lang])lang='es';
-function t(k){return (dict[lang]||dict.es)[k]||k}
+const mangaLabels={es:'Manga',en:'Manga',pt:'Mangá',ja:'漫画',fr:'Manga',de:'Manga',it:'Manga','zh-CN':'漫画',id:'Manga'};
+function t(k){return k==='manga'?(mangaLabels[lang]||'Manga'):((dict[lang]||dict.es)[k]||dict.es[k]||k)}
 function applyLang(){root.lang=lang; const animeButton=D.querySelector('[data-anime-label]');if(animeButton)animeButton.textContent=({es:'Ver anime',en:'Watch anime',pt:'Ver anime',ja:'アニメを見る','zh-CN':'观看动画',id:'Tonton anime'}[lang]||'Ver anime'); D.querySelectorAll('[data-i18n]').forEach(x=>x.textContent=t(x.dataset.i18n)); const sel=D.querySelector('#langSelect');if(sel)sel.value=lang;storage.set('tg-lang',lang)}
 function setTheme(v){root.dataset.theme=v;storage.set('tg-theme',v)}
 setTheme(storage.get('tg-theme')||'dark');
