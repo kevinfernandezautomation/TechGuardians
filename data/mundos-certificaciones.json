@@ -2996,6 +2996,80 @@
         "Food Traceability Developer",
         "Food Process Automation Engineer"
       ]
+    },
+    {
+      "id": "techtoys",
+      "index": 46,
+      "name": "TECH TOYS GUARDIANS",
+      "objective": {
+        "es": "Diseñar juguetes inteligentes, programar prototipos y evaluar seguridad y calidad.",
+        "en": "Design smart toys, program prototypes and evaluate safety and quality."
+      },
+      "certifications": [
+        {
+          "name": "ASQ Certified Quality Engineer (CQE)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISTQB CTFL",
+          "status": "verify-provider"
+        },
+        {
+          "name": "Autodesk Certified Professional (CAD)",
+          "status": "verify-provider"
+        },
+        {
+          "name": "ISO 8124 (norma / standard)",
+          "status": "standard"
+        },
+        {
+          "name": "ASTM F963 (norma / standard)",
+          "status": "standard"
+        },
+        {
+          "name": "EN 71 (norma / standard)",
+          "status": "standard"
+        },
+        {
+          "name": "IEC 62115 (norma / standard)",
+          "status": "standard"
+        }
+      ],
+      "resource": {
+        "name": "Arduino Documentation",
+        "url": "https://docs.arduino.cc/"
+      },
+      "tools": [
+        "Blender",
+        "Autodesk Fusion",
+        "SolidWorks",
+        "FreeCAD",
+        "Tinkercad",
+        "Arduino",
+        "Raspberry Pi",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "roles": [
+        "Toy Designer",
+        "Toy Engineer",
+        "Industrial Designer",
+        "Robotics Engineer",
+        "Embedded Systems Engineer",
+        "Smart Toy Developer",
+        "Toy Quality Engineer",
+        "Toy Safety Specialist",
+        "3D Artist"
+      ],
+      "languages": [
+        "C",
+        "C++",
+        "Python",
+        "Scratch",
+        "C#",
+        "JavaScript",
+        "MicroPython"
+      ]
     }
   ]
 }
