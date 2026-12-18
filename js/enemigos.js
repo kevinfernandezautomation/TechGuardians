@@ -16,17 +16,50 @@ ja:['ワールド','対象ワールド','テーマ別バリエーション','セ
 'zh-CN':['世界','覆盖的世界','主题变体','安全哨兵','项目控制者','系统处理器','运营管理者','审计核心','技术协调者','连接控制者','高级智能','数字幻术师','终极威胁'],
 id:['Dunia','Dunia yang dicakup','Varian tematik','Penjaga keamanan','Pengendali proyek','Prosesor sistem','Pengatur operasi','Inti audit','Orkestrator teknologi','Pengendali koneksi','Kecerdasan tingkat lanjut','Ilusionis digital','Ancaman terakhir'],
 hi:['दुनिया','शामिल दुनियाएँ','विषयगत रूप','सुरक्षा प्रहरी','परियोजना नियंत्रक','सिस्टम प्रोसेसर','संचालन नियंत्रक','ऑडिट कोर','तकनीकी संयोजक','कनेक्शन नियंत्रक','उन्नत बुद्धिमत्ता','डिजिटल भ्रमकारी','अंतिम खतरा']};
+const chosenVariants=new Map();
+const football={es:'Fútbol',en:'Football',pt:'Futebol',fr:'Football',de:'Fußball',it:'Calcio',ja:'サッカー','zh-CN':'足球',id:'Sepak bola',hi:'फ़ुटबॉल'};
+function variantPicker(card,preview,heading,world,meta,copy,labels){
+ const sport=!!meta.variants,files=[...new Set([meta.file,...(meta.variants||meta.alternates)])];
+ const selectedName=create('p',null,'variant-selected');selectedName.setAttribute('aria-live','polite');
+ const variants=create('div',null,'variant-row');variants.setAttribute('role','group');variants.setAttribute('aria-label',sport?copy[10]:labels[2]);
+ const buttons=[];
+ const titles=files.map((file,j)=>sport?([football[lang]||football.en,'NBA','NFL','MLB'][j]):labels[2]+' '+(j+1));
+ function select(file){
+  const i=files.indexOf(file);if(i<0)return;
+  chosenVariants.set(world.id,file);
+  const name=meta.variantNames?.[file]||meta.name||copy[4];heading.textContent=name;
+  const portrait=api.portrait(world.id,lang,file);portrait.alt=name+' · '+titles[i];
+  preview.replaceChildren(portrait);selectedName.textContent=titles[i];
+  buttons.forEach((button,j)=>button.setAttribute('aria-pressed',String(j===i)));
+ }
+ files.forEach((file,j)=>{
+  const button=create('button',null,'variant-button');button.type='button';button.title=titles[j];button.setAttribute('aria-label',titles[j]+(meta.variantNames?.[file]?' · '+meta.variantNames[file]:''));
+  const pic=api.portrait(world.id,lang,file);pic.alt='';
+  button.append(pic,create('span',titles[j],'variant-label'));button.onclick=()=>select(file);
+  buttons.push(button);variants.append(button);
+ });
+ card.append(selectedName,variants);
+ select(files.includes(chosenVariants.get(world.id))?chosenVariants.get(world.id):meta.file);
+}
+const backTopLabels={es:'Volver al inicio de la página',en:'Back to top',pt:'Voltar ao início da página',fr:'Retour en haut de page',de:'Zum Seitenanfang',it:'Torna all’inizio della pagina',ja:'ページの先頭へ','zh-CN':'返回页面顶部',id:'Kembali ke atas',hi:'पृष्ठ के शीर्ष पर वापस जाएँ'};
+function updateBackTop(){
+ const anchor=$('back-to-top');
+ if(anchor)anchor.hidden=(window.scrollY||0)<240;
+}
 function render(){
  const copy=api.words(lang),nav=window.TGLanguage.get(lang).nav,labels=detail[lang]||detail.en;
  document.documentElement.lang=lang;document.title=copy[0]+' | TECH GUARDIANS';
+ const backTop=$('back-to-top');if(backTop){const label=backTopLabels[lang]||backTopLabels.en;backTop.title=label;backTop.setAttribute('aria-label',label)}
  ['enemy-heading','enemy-intro','enemy-world-title','boss-title','boss-link','world-link'].forEach((id,i)=>$(id).textContent=copy[[0,1,2,3,3,2][i]]);
  $('enemy-list').replaceChildren();$('boss-list').replaceChildren();
  worlds.forEach((world,i)=>{
   const meta=api.roster[world.id];if(!meta)return;
   const card=create('article',null,'catalog-card');card.id='enemy-'+world.id;
-  card.append(api.portrait(world.id,lang),create('h3',meta.name||copy[4]),create('h4',labels[0]+' '+(i+1)+' · '+world.name));
+  const preview=create('div',null,'enemy-preview');preview.append(api.portrait(world.id,lang));
+  const heading=create('h3',meta.name||copy[4]);
+  card.append(preview,heading,create('h4',labels[0]+' '+(i+1)+' · '+world.name));
   if(meta.procedural)card.append(create('p',copy[5],'num'));
-  if(meta.variants||meta.alternates){const sport=!!meta.variants;card.append(create('p',sport?copy[10]:labels[2]));const variants=create('div',null,'variant-row');(meta.variants||meta.alternates).forEach((file,j)=>{const pic=api.portrait(world.id,lang,file);pic.alt=sport?['Soccer','NBA','NFL','MLB'][j]:labels[2];pic.title=pic.alt;variants.append(pic)});card.append(variants)}
+  if(meta.variants||meta.alternates)variantPicker(card,preview,heading,world,meta,copy,labels);
   const actions=create('div',null,'catalog-actions');actions.append(link(nav[3],'html/mundo-detalle.html?world='+encodeURIComponent(world.id),'play details-link'),link(nav[2],window.TGLanguage.playURL(world.id,lang),'play'));card.append(actions);$('enemy-list').append(card);
  });
  const finalCard=create('article',null,'catalog-card'),finalImg=create('img',null,'enemy-art');finalImg.src='juego/assets/enemies/final-enemigo.webp?v=20261218final2';finalImg.alt=copy[4];finalImg.loading='lazy';finalImg.decoding='async';
@@ -43,5 +76,11 @@ function render(){
  });
 }
 window.addEventListener('tg-language-change',e=>{if(window.TGLanguage.valid(e.detail)){lang=e.detail;render()}});
-render();if(location.hash.startsWith('#enemy-'))document.getElementById(location.hash.slice(1))?.scrollIntoView();
+function moveToSection(){
+ const id=location.hash.slice(1);
+ if(id==='page-top'||id==='bosses'||id==='world-enemies'||id.startsWith('enemy-'))$(id)?.scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange',moveToSection);
+window.addEventListener('scroll',updateBackTop,{passive:true});
+render();moveToSection();updateBackTop();
 })();

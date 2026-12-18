@@ -810,7 +810,8 @@ function drawArtifact(x,y,kind){const premium=premiumArtifacts[kind];if(premium&
  g.shadowColor='#ffcf47';g.shadowBlur=24;const gold=g.createLinearGradient(-18,-18,18,18);gold.addColorStop(0,'#fff7c0');gold.addColorStop(.45,'#ffc331');gold.addColorStop(1,'#a95709');
  g.beginPath();for(let j=0;j<6;j++){let a=j*Math.PI/3-Math.PI/2;let px=Math.cos(a)*20,py=Math.sin(a)*20;j?g.lineTo(px,py):g.moveTo(px,py)}g.closePath();g.fillStyle=gold;g.fill();g.shadowBlur=0;g.lineWidth=3;g.strokeStyle='#fff2aa';g.stroke();
  g.fillStyle='#573000';g.font='bold 20px system-ui';g.textAlign='center';g.textBaseline='middle';g.fillText(glyph,0,1);g.strokeStyle='#ffe89988';g.lineWidth=1;g.beginPath();g.arc(0,0,26,0,Math.PI*1.6);g.stroke();g.restore();}
-const supportQaEnemySprites={};for(const kind of ['qa','support']){const im=new Image();im.decoding='async';im.src='assets/enemies/'+kind+'-guardians-premium.webp?v=20261112qa2';supportQaEnemySprites[kind]=im;}
+const namedWorldEnemyFiles={"robot":"servo-rogue.webp","cyber":"cyber-breach-phantom.webp","qa":"defect-marauder.webp","support":"ticket-saboteur.webp","fullstack":"stack-corruptor.webp","nano":"nano-hexa-drone.webp","devops":"pipeline-breaker.webp","scrum":"project-blocker.webp","ai":"neural-rogue.webp","digital":"digital-disruptor.webp","telecom":"signal-jammer.webp","quantum":"quantum-rift.webp","process":"process-chaos-titan.webp","ml":"model-drift-drone.webp","startup":"idea-hijacker.webp","governance":"policy-override.webp","public":"regulatory-enforcer.webp","skills":"conflict-drone.webp","fintech":"fintech-fraud-bot.webp","gametech":"game-glitch-drone.webp","recruiter":"talent-filter-x.webp","audit":"audit-trace-phantom.webp","xr":"reality-glitch-x.webp","greentech":"eco-flux-ravager.webp","biotech":"genome-mutator.webp","sales":"deal-hijacker.webp","consulting":"deadline-distorter.webp","enterprise":"systems-overwatch.webp","iot":"sensor-grid-titan.webp","medtech":"rogue-medic.webp","psytech":"mind-mirage.webp","safetytech":"hazard-titan.webp","legaltech":"verdict-phantom.webp","edutech":"knowledge-corruptor.webp","energy":"carbon-overlord.webp","geotechnology":"geo-rift-wraith.webp","buildtech":"blueprint-crusher.webp","musictech":"sonic-distortion.webp","actingtech":"screen-trickster.webp","foodtech":"biohazard-chef.webp","techtoys":"patchwork-menace.webp","insuretech":"risk-reaper.webp","sporttech":"goalbreaker-drone.webp"};
+const supportQaEnemySprites={};for(const kind of ['qa','support']){const im=new Image();im.decoding='async';im.src='assets/enemies/'+namedWorldEnemyFiles[kind]+'?v=20261218names45';supportQaEnemySprites[kind]=im;}
 function drawEnemy(x,y,kind,variant=0,scale=1){scale*=1.21;const visualScale=scale*1.05;
  const premium=supportQaEnemySprites[kind];if(premium&&premium.complete&&premium.naturalWidth){g.save();g.translate(x+17,y+17+Math.sin(tick*.075+variant)*2);g.translate(0,-31*(visualScale-scale));g.scale(visualScale,visualScale);g.shadowColor=kind==='qa'?'#ff6178':'#32dfff';g.shadowBlur=8.4;g.drawImage(premium,-28,-31,56,62);g.restore();return;}
 
@@ -948,7 +949,13 @@ function drawNeonPortal(x,y,open){
 
 // World-specific WebP atlases: images are decoded once and reused by Canvas.
 // Canonical aliases for identical sprites; legacy world numbers are not menu positions.
+const humanoidWorldEnemyFiles={robot:namedWorldEnemyFiles.robot,cyber:namedWorldEnemyFiles.cyber};
+const humanoidWorldEnemySprites={};
+for(const [kind,file] of Object.entries(humanoidWorldEnemyFiles)){
+ const img=new Image();img.decoding='async';img.src='assets/enemies/'+file+'?v=20261218humanoids';humanoidWorldEnemySprites[kind]=img;
+}
 const canonicalWorldSprite=(dir,number,kind)=>{
+ if(dir==='enemies'&&namedWorldEnemyFiles[kind])return namedWorldEnemyFiles[kind];
  if(kind==='mediatech')return ({backgrounds:'mediatech-guardians.webp',enemies:'disinformation-phantom.webp',artifacts:'voice-nexus.webp'})[dir];
  if(dir==='backgrounds'&&['consulting','enterprise','iot'].includes(kind))return `world-${({consulting:33,enterprise:34,iot:35})[kind]}.webp`;
  if(dir==='backgrounds'&&(kind==='scrum'||kind==='project'))return 'world-32.webp';
@@ -956,12 +963,9 @@ const canonicalWorldSprite=(dir,number,kind)=>{
  if(dir==='backgrounds'&&kind==='xr')return 'world-26.webp';
  if(dir==='artifacts'&&kind==='fullstack')return 'fullstack-01.webp';
  if(dir==='artifacts'&&kind==='ml')return 'ml-chip.webp';
- if(dir==='enemies'&&kind==='startup')return 'world-18.webp';
- if(dir==='enemies'&&number===36)return 'sport-soccer.webp';
  return `world-${String(number).padStart(2,'0')}.webp`;
 };
-const salesAlternateEnemy=new Image();salesAlternateEnemy.src='assets/enemies/world-32.webp?v=20261217enemies';
-const worldThemeAssets={};for(let n=7;n<=worlds.length;n++){const assetNumber=worldAssetNumber[n-1];const images={};for(const [key,dir] of [['bg','backgrounds'],['enemy','enemies'],['artifact','artifacts']]){const im=new Image();im.decoding='async';im.src=worlds[n-1].kind==='sporttech'?sportPath(dir,'soccer'):(key==='enemy'&&worlds[n-1].kind==='startup')?'assets/enemies/world-18.webp?v=20261121innovation':(key==='enemy'&&worlds[n-1].kind==='medtech')?'assets/enemies/medtech-enemigo.webp?v=20261121':(key==='bg'&&worlds[n-1].kind==='medtech')?'assets/backgrounds/medtech-guardians-fondo.webp':(key==='bg'&&worlds[n-1].kind==='recruiter')?'assets/backgrounds/tech-recruiter-guardians.webp':`assets/${dir}/${canonicalWorldSprite(dir,key==='enemy'&&worlds[n-1].kind==='fullstack'?7:assetNumber,worlds[n-1].kind)}?v=20261217enemies`;images[key]=im}worldThemeAssets[n]=images}
+const worldThemeAssets={};for(let n=7;n<=worlds.length;n++){const assetNumber=worldAssetNumber[n-1];const images={};for(const [key,dir] of [['bg','backgrounds'],['enemy','enemies'],['artifact','artifacts']]){const im=new Image();im.decoding='async';im.src=worlds[n-1].kind==='sporttech'?sportPath(dir,'soccer'):(key==='bg'&&worlds[n-1].kind==='medtech')?'assets/backgrounds/medtech-guardians-fondo.webp':(key==='bg'&&worlds[n-1].kind==='recruiter')?'assets/backgrounds/tech-recruiter-guardians.webp':`assets/${dir}/${canonicalWorldSprite(dir,key==='enemy'&&worlds[n-1].kind==='fullstack'?7:assetNumber,worlds[n-1].kind)}?v=20261217enemies`;images[key]=im}worldThemeAssets[n]=images}
 const heroAnimationSheets={};for(const id of ['kira','noah','maya','leo','hana','sofia']){const im=new Image();im.decoding='async';im.src=`assets/personajes/animations/${id}-sheet.webp?v=20261215mediawalk`;heroAnimationSheets[id]=im}
 // La ausencia de una imagen nunca debe detener el bucle de juego.
 function imageReady(img){return !!(img&&img.complete&&img.naturalWidth>0&&img.naturalHeight>0)}
@@ -1011,7 +1015,7 @@ for(const [kind,files] of Object.entries(themedArtifactVariants)){
  themedArtifactVariants[kind]=files.map(file=>{const img=new Image();img.decoding='async';img.src='assets/artifacts/'+file+'?v=20261215edu47';return img});
 }
 function themedArtifact(x,y,artifactIndex=0){const variants=themedArtifactVariants[worlds[stage]?.kind];const candidate=variants?.[artifactIndex%variants.length];const fallback=worlds[stage]?.kind==="sporttech"?sportImages[sportKey()].artifacts:stage===worlds.length?finalWorldAssets.artifact:worldThemeAssets[stage+1]?.artifact;const im=imageReady(candidate)?candidate:fallback;if(!imageReady(im))return false;g.save();g.shadowColor='#ffd66b';g.shadowBlur=14;g.drawImage(im,x-29,y-29,58,58);g.restore();return true}
-function themedEnemy(e){if(stage===worlds.length)return finalEnemyArt(e);if(['robot','cyber','recruiter','xr','greentech','biotech'].includes(worlds[stage]?.kind))return false;const im=worlds[stage]?.kind==="sporttech"?sportImages[sportKey()].enemies:worldThemeAssets[stage+1]?.enemy;if(!imageReady(im))return false;const art=worlds[stage]?.kind==='sales'&&e.variant%2===1&&imageReady(salesAlternateEnemy)?salesAlternateEnemy:im;const baseScale=(e.scale||1)*1.111,scale=baseScale*1.05;g.save();g.translate(e.x+18,e.merged?e.y+34*1.21*e.scale-23*scale:e.y+17-23*(scale-baseScale));g.scale(scale,scale);g.shadowColor='#ff5878';g.shadowBlur=7;g.drawImage(art,-23,-23,46,46);g.restore();return true}
+function themedEnemy(e){if(stage===worlds.length)return finalEnemyArt(e);const im=humanoidWorldEnemySprites[worlds[stage]?.kind]||(worlds[stage]?.kind==="sporttech"?sportImages[sportKey()].enemies:worldThemeAssets[stage+1]?.enemy);if(!imageReady(im))return false;const art=im;const baseScale=(e.scale||1)*1.111,scale=baseScale*1.05;g.save();g.translate(e.x+18,e.merged?e.y+34*1.21*e.scale-23*scale:e.y+17-23*(scale-baseScale));g.scale(scale,scale);g.shadowColor='#ff5878';g.shadowBlur=7;g.drawImage(art,-23,-23,46,46);g.restore();return true}
 // Mundo final: recursos WebP y desfile de enemigos de todos los mundos previos.
 const finalWorldAssets={};
 for(const [key,folder,file] of [
@@ -1023,8 +1027,8 @@ for(const [key,folder,file] of [
 const finalEnemyRoster=[];
 for(let n=1;n<=worlds.length;n++){
  const im=new Image();im.decoding='async';
- const filenames={1:'data-corrupt-drone.webp',2:'aero-interceptor.webp',5:'qa-guardians-premium.webp',6:'support-guardians-premium.webp'};
- im.src=worlds[n-1]?.kind==='sporttech'?sportPath('enemies','soccer'):worlds[n-1]?.kind==='medtech'?'assets/enemies/medtech-enemigo.webp?v=20261121':'assets/enemies/'+(filenames[n]||canonicalWorldSprite('enemies',worlds[n-1]?.kind==='fullstack'?7:worldAssetNumber[n-1],worlds[n-1]?.kind)+'?v=20261217enemies' );
+ const filenames={1:'data-corrupt-drone.webp',2:'aero-interceptor.webp'};
+ im.src=worlds[n-1]?.kind==='sporttech'?sportPath('enemies','soccer'):'assets/enemies/'+(filenames[n]||canonicalWorldSprite('enemies',worlds[n-1]?.kind==='fullstack'?7:worldAssetNumber[n-1],worlds[n-1]?.kind)+'?v=20261217enemies' );
  finalEnemyRoster.push(im);
 }
 function finalEnemyArt(e){

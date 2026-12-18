@@ -13,190 +13,230 @@ const roster={
   },
   "robot": {
     "world": "ROBOT GUARDIANS",
-    "file": "world-03.webp",
-    "procedural": true
+    "file": "servo-rogue.webp",
+    "name": "Servo Rogue"
   },
   "cyber": {
     "world": "CYBER GUARDIANS",
-    "file": "world-04.webp",
-    "procedural": true
+    "file": "cyber-breach-phantom.webp",
+    "name": "Cyber Breach Phantom"
   },
   "qa": {
     "world": "QA GUARDIANS",
-    "file": "qa-guardians-premium.webp"
+    "file": "defect-marauder.webp",
+    "name": "Defect Marauder"
   },
   "support": {
     "world": "SUPPORT GUARDIANS",
-    "file": "support-guardians-premium.webp"
+    "file": "ticket-saboteur.webp",
+    "name": "Ticket Saboteur"
   },
   "fullstack": {
     "world": "FULLSTACK GUARDIANS",
-    "file": "world-07.webp"
+    "file": "stack-corruptor.webp",
+    "name": "Stack Corruptor"
   },
   "nano": {
     "world": "NANO GUARDIANS",
-    "file": "world-08.webp"
+    "file": "nano-hexa-drone.webp",
+    "name": "Nano Hexa Drone"
   },
   "devops": {
     "world": "DEVOPS GUARDIANS",
-    "file": "world-09.webp"
+    "file": "pipeline-breaker.webp",
+    "name": "Pipeline Breaker"
   },
   "scrum": {
     "world": "IT PROJECT MANAGEMENT GUARDIANS",
-    "file": "world-10.webp"
+    "file": "project-blocker.webp",
+    "name": "Project Blocker"
   },
   "ai": {
     "world": "AI GUARDIANS",
-    "file": "world-11.webp"
+    "file": "neural-rogue.webp",
+    "name": "Neural Rogue"
   },
   "digital": {
     "world": "DIGITAL GUARDIANS",
-    "file": "world-12.webp"
+    "file": "digital-disruptor.webp",
+    "name": "Digital Disruptor"
   },
   "telecom": {
     "world": "TELECOM GUARDIANS",
-    "file": "world-13.webp"
+    "file": "signal-jammer.webp",
+    "name": "Signal Jammer"
   },
   "quantum": {
     "world": "QUANTUM GUARDIANS",
-    "file": "world-14.webp"
+    "file": "quantum-rift.webp",
+    "name": "Quantum Rift"
   },
   "process": {
     "world": "PROCESS GUARDIANS",
-    "file": "world-15.webp"
+    "file": "process-chaos-titan.webp",
+    "name": "Process Chaos Titan"
   },
   "ml": {
     "world": "MACHINE LEARNING GUARDIANS",
-    "file": "world-17.webp"
+    "file": "model-drift-drone.webp",
+    "name": "Model Drift Drone"
   },
   "startup": {
     "world": "INNOVATION GUARDIANS",
-    "file": "world-18.webp"
+    "file": "idea-hijacker.webp",
+    "name": "Idea Hijacker"
   },
   "governance": {
     "world": "IT GOVERNANCE GUARDIANS",
-    "file": "world-20.webp"
+    "file": "policy-override.webp",
+    "name": "Policy Override"
   },
   "public": {
     "world": "GOVERNMENT RELATIONS GUARDIANS",
-    "file": "world-21.webp"
+    "file": "regulatory-enforcer.webp",
+    "name": "Regulatory Enforcer"
   },
   "skills": {
     "world": "POWER SKILLS GUARDIANS",
-    "file": "world-22.webp"
+    "file": "conflict-drone.webp",
+    "name": "Conflict Drone"
   },
   "fintech": {
     "world": "FINTECH GUARDIANS",
-    "file": "world-23.webp"
+    "file": "fintech-fraud-bot.webp",
+    "name": "Fintech Fraud Bot"
   },
   "gametech": {
     "world": "GAMETECH GUARDIANS",
-    "file": "world-24.webp"
+    "file": "game-glitch-drone.webp",
+    "name": "Game Glitch Drone"
   },
   "recruiter": {
     "world": "TECH RECRUITER GUARDIANS",
-    "file": "world-26.webp",
-    "procedural": true
+    "file": "talent-filter-x.webp",
+    "name": "Talent Filter X"
   },
   "audit": {
     "world": "IT AUDIT GUARDIANS",
-    "file": "world-27.webp"
+    "file": "audit-trace-phantom.webp",
+    "name": "Audit Trace Phantom"
   },
   "xr": {
     "world": "XR GUARDIANS",
-    "file": "world-28.webp",
-    "procedural": true
+    "file": "reality-glitch-x.webp",
+    "name": "Reality Glitch X"
   },
   "greentech": {
     "world": "GREENTECH GUARDIANS",
-    "file": "world-29.webp",
-    "procedural": true
+    "file": "eco-flux-ravager.webp",
+    "name": "Eco Flux Ravager"
   },
   "biotech": {
     "world": "BIOTECH GUARDIANS",
-    "file": "world-30.webp",
-    "procedural": true
+    "file": "genome-mutator.webp",
+    "name": "Genome Mutator"
   },
   "sales": {
     "world": "IT SALES SOLUTIONS GUARDIANS",
-    "file": "world-31.webp",
-    "alternates": [
-      "world-32.webp"
-    ]
+    "file": "deal-hijacker.webp",
+    "name": "Deal Hijacker"
   },
   "consulting": {
     "world": "IT CONSULTING GUARDIANS",
-    "file": "world-33.webp"
+    "file": "deadline-distorter.webp",
+    "name": "Deadline Distorter"
   },
   "enterprise": {
     "world": "ENTERPRISE SYSTEMS GUARDIANS",
-    "file": "world-34.webp"
+    "file": "systems-overwatch.webp",
+    "name": "Systems Overwatch"
   },
   "iot": {
     "world": "IOT GUARDIANS",
-    "file": "world-35.webp"
+    "file": "sensor-grid-titan.webp",
+    "name": "Sensor Grid Titan"
   },
   "medtech": {
     "world": "MEDTECH GUARDIANS",
-    "file": "medtech-enemigo.webp"
+    "file": "rogue-medic.webp",
+    "name": "Rogue Medic"
   },
   "sporttech": {
     "world": "SPORT TECH GUARDIANS",
-    "file": "sport-soccer.webp",
+    "file": "goalbreaker-drone.webp",
     "variants": [
-      "sport-soccer.webp",
-      "sport-nba.webp",
-      "sport-nfl.webp",
-      "sport-mlb.webp"
-    ]
+      "goalbreaker-drone.webp",
+      "hoop-havoc.webp",
+      "gridiron-crusher.webp",
+      "diamond-striker.webp"
+    ],
+    "name": "Goalbreaker Drone",
+    "variantNames": {
+      "goalbreaker-drone.webp": "Goalbreaker Drone",
+      "hoop-havoc.webp": "Hoop Havoc",
+      "gridiron-crusher.webp": "Gridiron Crusher",
+      "diamond-striker.webp": "Diamond Striker"
+    }
   },
   "psytech": {
     "world": "PSYTECH GUARDIANS",
-    "file": "world-37.webp"
+    "file": "mind-mirage.webp",
+    "name": "Mind Mirage"
   },
   "safetytech": {
     "world": "SAFETY TECH GUARDIANS",
-    "file": "world-38.webp"
+    "file": "hazard-titan.webp",
+    "name": "Hazard Titan"
   },
   "legaltech": {
     "world": "LEGAL TECH GUARDIANS",
-    "file": "world-39.webp"
+    "file": "verdict-phantom.webp",
+    "name": "Verdict Phantom"
   },
   "edutech": {
     "world": "EDUTECH GUARDIANS",
-    "file": "world-40.webp"
+    "file": "knowledge-corruptor.webp",
+    "name": "Knowledge Corruptor"
   },
   "energy": {
     "world": "ENERGY GUARDIANS",
-    "file": "world-41.webp"
+    "file": "carbon-overlord.webp",
+    "name": "Carbon Overlord"
   },
   "geotechnology": {
     "world": "GEOTECHNOLOGY GUARDIANS",
-    "file": "world-42.webp"
+    "file": "geo-rift-wraith.webp",
+    "name": "Geo Rift Wraith"
   },
   "buildtech": {
     "world": "BUILDTECH GUARDIANS",
-    "file": "world-43.webp"
+    "file": "blueprint-crusher.webp",
+    "name": "Blueprint Crusher"
   },
   "musictech": {
     "world": "MUSIC TECH GUARDIANS",
-    "file": "world-44.webp"
+    "file": "sonic-distortion.webp",
+    "name": "Sonic Distortion"
   },
   "actingtech": {
     "world": "ACTING TECH GUARDIANS",
-    "file": "world-45.webp"
+    "file": "screen-trickster.webp",
+    "name": "Screen Trickster"
   },
   "foodtech": {
     "world": "FOOD TECH GUARDIANS",
-    "file": "world-46.webp"
+    "file": "biohazard-chef.webp",
+    "name": "Biohazard Chef"
   },
   "techtoys": {
     "world": "TECH TOYS GUARDIANS",
-    "file": "world-47.webp"
+    "file": "patchwork-menace.webp",
+    "name": "Patchwork Menace"
   },
   "insuretech": {
     "world": "INSURE TECH GUARDIANS",
-    "file": "world-48.webp"
+    "file": "risk-reaper.webp",
+    "name": "Risk Reaper"
   },
   "christmastech": {
     "world": "CHRISTMAS TECH GUARDIANS",
@@ -257,7 +297,7 @@ default:shell(-14,-14,28,28,5);eye(-8,-3);eye(3,-3);
  return canvas;
 }
 function portrait(id,lang,fileOverride){
- const meta=roster[id];const title=meta?.name||words(lang)[4];
+ const meta=roster[id];const title=meta?.variantNames?.[fileOverride||meta.file]||meta?.name||words(lang)[4];
  if(!meta?.file)return procedural(id,words(lang)[5]+': '+title);
  const img=node('img',null,'enemy-art');img.src='juego/assets/enemies/'+(fileOverride||meta.file)+'?v=20261217enemies';img.alt=title;img.loading='lazy';img.decoding='async';
  img.addEventListener('error',()=>img.replaceWith(procedural(id,words(lang)[5]+': '+title)),{once:true});return img;
