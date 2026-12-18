@@ -204,3 +204,27 @@ body.trailer-open{overflow:hidden}
 .topbar .site-tools{display:flex;flex-wrap:nowrap;align-items:center;max-width:100%;min-width:0}.topbar .site-tools select{max-width:145px;min-width:0}.topbar .a11y-panel[hidden]{display:none!important}
 @media(max-width:900px){.topbar .brand{order:0;min-width:0}.topbar .mobile-menu-toggle{order:1}.topbar .site-tools{order:2;margin-left:auto}.topbar nav#site-navigation{order:3}.topbar .a11y-panel{max-width:calc(100vw - 28px)}}
 @media(max-width:520px){.topbar .site-tools{flex-basis:100%;justify-content:flex-end}.topbar .site-tools select{max-width:45vw}}
+
+/* Align the anime button with the mobile navigation links. */
+@media(max-width:900px){
+ .topbar nav#site-navigation #openReader{display:block;width:100%;text-align:left;justify-content:flex-start;padding:12px 14px;border-radius:8px}
+}
+
+/* Cards and details for the enemy catalog; original game images retain their proportions. */
+.catalog-card .catalog-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:auto}
+.catalog-card .catalog-actions a{margin:0;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center}
+.catalog-card .catalog-actions .details-link{background:transparent;border:1px solid #6586a8;color:#d4efff}
+.enemy-art{display:block;width:100%;height:190px;object-fit:contain;background:radial-gradient(ellipse at center,#183b58,#081627 75%);border-radius:12px}
+.enemy-catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:18px 0 28px}
+.enemy-catalog-grid .catalog-card{scroll-margin-top:100px}
+.enemy-catalog-grid .catalog-card h3{font-size:1.15rem}
+.enemy-catalog-grid .catalog-card h4{margin:0;font-size:.9rem;color:#a9d6ff;font-weight:500}
+.enemy-catalog-grid .catalog-card .enemy-art{height:190px}
+.enemy-catalog-grid .catalog-card .variant-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.enemy-catalog-grid .catalog-card .variant-row .enemy-art{height:65px}
+.enemy-catalog-grid .catalog-card .play{margin-top:auto}
+.world-enemy-content{display:grid;grid-template-columns:minmax(120px,240px) minmax(0,1fr);align-items:center;gap:18px}
+.world-enemy-content .enemy-art{height:185px!important;object-fit:contain!important}
+.world-enemy-content h3{margin:0 0 8px}
+@media(max-width:950px){.enemy-catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.enemy-catalog-grid{grid-template-columns:minmax(0,1fr)}.world-enemy-content{grid-template-columns:1fr}.world-enemy-content .enemy-art{max-width:280px;margin:auto}}

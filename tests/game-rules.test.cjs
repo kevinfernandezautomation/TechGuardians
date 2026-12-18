@@ -5,9 +5,9 @@ for(const name of ['canEnemyShoot','safeQuestionTip']) vm.runInContext(s.match(n
 let count=0;
 const kinds=[...new Set([...s.matchAll(/kind:\s*['"]([^'"]+)['"]/g)].map(m=>m[1]))];
 for(const kind of kinds)for(const level of ['easy','normal','hard'])for(const [dead,stunned,frame] of [[false,false,100],[true,false,100],[false,true,100],[false,false,99]]){assert.equal(ctx.canEnemyShoot({kind,dead,stunnedUntil:stunned?200:0,shootAt:100},level,frame,100),level!=='easy'&&!dead&&!stunned&&frame>=100);count++;}
-const max=s.match(/maxLives=\(\)=>\(\{easy:\d+,normal:\d+,hard:\d+\}\)\[difficulty\]/)[0];for(const [difficulty,n] of Object.entries({easy:4,normal:3,hard:2})){assert.equal(vm.runInNewContext('const '+max+';maxLives()', {difficulty}),n);count++;}
+const max=s.match(/maxLives=\(\)=>\(\{easy:\d+,normal:\d+,hard:\d+\}\)\[difficulty\]/)[0];for(const [difficulty,n] of Object.entries({easy:3,normal:3,hard:2})){assert.equal(vm.runInNewContext('const '+max+';maxLives()', {difficulty}),n);count++;}
 for(const lang of ['es','en','en-GB','pt','ja','fr','de','it','hi','id','zh-CN']){assert.ok(ctx.safeQuestionTip(lang).length>10);count++;}
-assert.equal((s.match(/safeQuestionTip\(lang\)/g)||[]).length,3);count++;
+assert.equal((s.match(/safeQuestionTip\(lang\)/g)||[]).length,4);count++;
 console.log(`${count} comprobaciones correctas; ${kinds.length} tipos detectados. Pruebas de reglas aisladas, no navegador.`);
 
 const required=s.match(/function requiredWorldQuestions\(\)\{[^\n]+?\}/)[0].replace(/\{easy:2,normal:5,hard:10\}/,'{easy:2,normal:5,hard:10}');

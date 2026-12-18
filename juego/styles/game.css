@@ -227,3 +227,12 @@ nav.controls button:is(#special-attack,#defend) .control-status:not(:empty) {col
 .panel .completion-question{margin-top:16px;overflow-wrap:anywhere}
 
 #panel .pause-rule { text-align: start; margin: .55em 0; line-height: 1.45; overflow-wrap: anywhere; }
+
+/* Keep world-specific guests side by side and show the medal difficulty only once. */
+.guardian-selector.guest-selector{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.guest-selector .guardian-card{min-width:0;overflow-wrap:anywhere}
+.medal-summary .medal-instruction{font-weight:400;color:#d3e6f4}
+.medal-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.medal-level{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:10px 3px;text-align:center;background:#091b31;border:1px solid #365b79;border-radius:10px;min-width:0;overflow-wrap:anywhere}
+.medal-level span{font-size:1.65rem;line-height:1.2}
+.medal-level strong{font-size:clamp(.72rem,2.4vw,.95rem)}

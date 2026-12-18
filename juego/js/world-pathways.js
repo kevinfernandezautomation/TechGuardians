@@ -10,3 +10,7 @@ for(const key of Object.keys(window.tgWorldPathways.training)){window.tgWorldPat
 delete window.tgWorldPathways.training;
 
 window.tgWorldPathways.mediatech={"certifications": ["Adobe Certified Professional – Digital Video"], "tools": ["OBS Studio", "Audacity", "DaVinci Resolve", "WordPress", "InVID"], "roles": ["Periodista digital", "Locutor", "Productor audiovisual", "Editor multimedia", "Fact-checker"], "languages": ["HTML", "CSS", "JavaScript", "Python"]};
+
+// Technical English is now part of EduTech, rather than a separate playable world.
+for(const key of Object.keys(window.tgWorldPathways.english||{})){window.tgWorldPathways.edutech[key]=[...new Set([...(window.tgWorldPathways.edutech[key]||[]),...window.tgWorldPathways.english[key]])];}
+delete window.tgWorldPathways.english;
